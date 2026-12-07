@@ -1,0 +1,2 @@
+# jobis-skill
+skill AI
