@@ -1,0 +1,123 @@
+{
+ "versao": "protocolo_descoberta_v1",
+ "estado": "rascunho",
+ "congelado_em": null,
+ "nota": "Limiares sao opiniao ate o congelamento (D7). Mudanca depois do congelamento cria v2.",
+ "provisorios": [],
+ "universo": {
+  "redes": ["ethereum", "arbitrum", "base", "bsc"],
+  "coingecko_per_page": 250,
+  "coingecko_pagina_max": 20,
+  "mcap_min_usd": 1000000,
+  "mcap_max_usd": 100000000,
+  "fdv_max_usd": 300000000,
+  "coins_list_validade_dias": 7,
+  "categorias_validade_dias": 7,
+  "categorias_excluidas": [
+   "stablecoins",
+   "wrapped-tokens",
+   "bridged-tokens",
+   "liquid-staking-tokens",
+   "liquid-restaking-tokens",
+   "liquid-staked-eth",
+   "liquid-restaked-eth",
+   "leveraged-token",
+   "tokenized-stock",
+   "tokenized-products",
+   "tokenized-treasuries",
+   "tokenized-t-bills",
+   "tokenized-gold",
+   "tokenized-btc",
+   "exchange-based-tokens",
+   "yield-bearing-stablecoins",
+   "synthetic-dollar"
+  ],
+  "simbolos_excluidos": ["weth", "wbnb", "wbtc", "cbbtc", "btcb", "steth", "wsteth", "usdc", "usdt", "dai", "usde", "fdusd", "tusd", "busd", "frax", "lusd", "pyusd", "eurc"],
+  "idade_min_dias": 30,
+  "liquidez_soma_min_usd": 100000,
+  "liquidez_maior_par_min_usd": 50000,
+  "volume_24h_min_usd": 10000,
+  "vendas_24h_min": 10,
+  "ordem_max_fracao_liquidez": 0.01,
+  "dexscreener_lote": 30,
+  "fronteira_fracao": 0.2
+ },
+ "sinal": {
+  "c1_min": 1.25,
+  "c1_base_min_usd": 10000,
+  "c2_base_min_usd": 500000,
+  "persistencia_dias_min": 7,
+  "persistencia_dias_max": 35,
+  "novo_janela_dias": 180
+ },
+ "ordenacao": "lexicografica_v1",
+ "exibicao": {
+  "n_max": 5,
+  "ordem": "lexicografica"
+ },
+ "gate": {
+  "top_k": 15,
+  "goplus_max_chamadas": 25,
+  "taxa_max_pct": 10,
+  "liq_razao_v2_max": 3,
+  "fdv_liq_max": 1000,
+  "so_compras_min_compras": 10,
+  "colapso_h24_pct": -90,
+  "drenagem_queda_pct": 50,
+  "drenagem_janela_dias": 14,
+  "hack_janela_dias": 180,
+  "vendas_24h_min_vendabilidade": 20,
+  "lp_destravado_max_pct": 50,
+  "holder_unico_max_pct": 50,
+  "top10_rotulo_pct": 80,
+  "liq_inflada_fracao_material": 0.1,
+  "liq_inflada_conjunto": "soma_das_fracoes_contra_fracao_material",
+  "lp_fungivel_cobertura_min_pct": 50,
+  "lp_lista_tolerancia_pct": 1,
+  "lp_holders_top_n": 10,
+  "cannot_sell_all_ausente": "nv_sem_simulacao_ok",
+  "lp_v2_sem_avaliacao": "nv_se_v2_maior_par_e_lp_nao_avaliado",
+  "lp_cobertura_com_nft": "so_queimadas_ou_travadas_e_soma_ate_100_mais_tolerancia",
+  "lp_cobertura_sem_nft": "consistencia_top_n_lista_cheia_e_soma_ate_100_mais_tolerancia",
+  "honeypot_so_heuristica": "nv_com_simulacao_ok_e_taxas_no_limite",
+  "reavaliacao_nv_rede": "uma_vez_no_fim_do_gate_e_na_retomada_sem_host_parado",
+  "nv_reavaliaveis": "rede_sem_allowlist_derivados_de_rede_e_goplus_code_2_ou_5000",
+  "protocolo_morto": "deprecated_ou_deadfrom_em_todos_rugged_em_qualquer"
+ },
+ "reconfirmacao": {
+  "queda_liquidez_max_pct": 30,
+  "h1_min_pct": -50,
+  "h1_ausente": "nv_salvo_sem_negociacao_1h"
+ },
+ "controles": {
+  "k_pre": 10,
+  "k_pos": 10
+ },
+ "cooldown": {
+  "lista_dias": 7,
+  "ativo_dias": 30
+ },
+ "desfechos": {
+  "horizontes_meses": [3, 6, 12],
+  "tolerancia_dias": 2,
+  "liquidez_morte_usd": 1000,
+  "custo_fixo_pct": 2.0,
+  "evento_retorno_min_vs_btc": 1.0,
+  "morte_regra": "conservadora_e_reportada",
+  "morte_leituras_min": 2,
+  "morte_intervalo_min_horas": 12
+ },
+ "estagios": {
+  "orcamento_segundos": 450,
+  "retomada": "mesmo_dia_utc"
+ },
+ "ficha": {
+  "nv_explicaveis": ["NV_GOPLUS_CAMPOS_NULOS", "NV_SOURCIFY", "NV_HONEYPOT_HEURISTICA"],
+  "nv_sourcify_exige_evidencia": "fonte_primaria"
+ },
+ "avaliacao": {
+  "n_poder": null,
+  "h_d_f_confirmatoria": false,
+  "h_d_f_motivo": "S(t) mediu 5 por run em 08/12/2026, abaixo de 10 primeiras entradas por mes (handoff 5.15.8): descoberta exploratoria"
+ }
+}

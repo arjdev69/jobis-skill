@@ -1,0 +1,88 @@
+{
+ "id": "token-sintetico",
+ "symbol": "tkn",
+ "name": "Token Sintetico",
+ "asset_platform_id": "ethereum",
+ "description": {
+  "en": "Texto do emissor que nunca deve sair do script."
+ },
+ "links": {
+  "homepage": [
+   "https://projeto-sintetico.example"
+  ]
+ },
+ "platforms": {},
+ "detail_platforms": {},
+ "market_data": {
+  "current_price": {
+   "usd": 2.0,
+   "btc": 2e-05
+  },
+  "market_cap": {
+   "usd": 5000000.0
+  },
+  "fully_diluted_valuation": {
+   "usd": 10000000.0
+  },
+  "total_volume": {
+   "usd": 250000.0
+  },
+  "circulating_supply": 2500000.0,
+  "total_supply": 5000000.0,
+  "max_supply": 5000000.0,
+  "last_updated": "2026-12-07T11:58:00.000Z"
+ },
+ "tickers": [
+  {
+   "base": "TKN",
+   "target": "BRL",
+   "market": {
+    "name": "Corretora BR",
+    "identifier": "mercado_bitcoin",
+    "has_trading_incentive": false
+   },
+   "last": 10.5,
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://corretora.example/tkn"
+  },
+  {
+   "base": "TKN",
+   "target": "USDT",
+   "market": {
+    "name": "Corretora Global",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 2.0,
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://global.example/tkn"
+  },
+  {
+   "base": "TKN",
+   "target": "USDT",
+   "market": {
+    "name": "Corretora Parada",
+    "identifier": "corretora_parada",
+    "has_trading_incentive": false
+   },
+   "last": 2.1,
+   "is_anomaly": false,
+   "is_stale": true
+  },
+  {
+   "base": "0X1111111111111111111111111111111111111111",
+   "target": "0X3333333333333333333333333333333333333333",
+   "market": {
+    "name": "Uniswap V3 (Ethereum)",
+    "identifier": "uniswap_v3",
+    "has_trading_incentive": false
+   },
+   "last": 2.0,
+   "is_anomaly": false,
+   "is_stale": false
+  }
+ ],
+ "last_updated": "2026-12-07T11:58:00.000Z"
+}

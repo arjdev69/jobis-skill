@@ -1,0 +1,13 @@
+{
+ "ficha_id": "20261207T120000Z-arbitrum-45d9831d",
+ "asset_key": "arbitrum:0x45d9831d8751b2325f3dbf48db748723726e1c8c",
+ "as_of": "2026-12-07T12:00:00Z",
+ "mercado": {
+  "preco_usd": {"valor": 0.5, "source_url": "https://exemplo.invalido/preco", "observed_at": "2026-12-07T11:59:00Z"},
+  "oferta_circulante": {"valor": 1000000, "source_url": "https://exemplo.invalido/oferta", "observed_at": "2026-12-07T11:59:00Z"},
+  "oferta_total": {"valor": 10000000, "source_url": "https://exemplo.invalido/oferta", "observed_at": "2026-12-07T11:59:00Z"},
+  "oferta_maxima": {"valor": null, "estado": "sem_dado", "motivo": "max_supply nulo", "source_url": "https://exemplo.invalido/oferta", "observed_at": "2026-12-07T11:59:00Z"},
+  "liquidez_maior_par_usd": {"valor": 200000, "source_url": "https://exemplo.invalido/par", "observed_at": "2026-12-07T11:59:00Z"},
+  "maior_par": {"versao": "v2", "endereco_par": "0x1111111111111111111111111111111111111111"}
+ }
+}

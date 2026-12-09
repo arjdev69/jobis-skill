@@ -1,0 +1,229 @@
+{
+ "ficha_id": "20261207T120000Z-arbitrum-1234abcd",
+ "asset_key": "arbitrum:0x1234abcd00000000000000000000000000005678",
+ "as_of": "2026-12-07T11:58:00Z",
+ "origem_ideia": "busca própria",
+ "identidade": {
+  "confirmada": true,
+  "fontes": [
+   {
+    "fonte": "rpc",
+    "source_url": "https://arb1.arbitrum.io/rpc",
+    "observed_at": "2026-12-07T11:57:00Z",
+    "name": "Token Sintetico",
+    "symbol": "TSIN",
+    "decimals": 18,
+    "gecko_id": null
+   },
+   {
+    "fonte": "coingecko",
+    "source_url": "https://api.coingecko.com/api/v3/coins/arbitrum-one/contract/0x1234abcd00000000000000000000000000005678",
+    "observed_at": "2026-12-07T11:57:30Z",
+    "name": "Token Sintetico",
+    "symbol": "TSIN",
+    "decimals": 18,
+    "gecko_id": "token-sintetico"
+   }
+  ],
+  "divergencias": [],
+  "homonimos": []
+ },
+ "mercado": {
+  "preco_usd": {
+   "valor": 0.0125,
+   "source_url": "https://api.dexscreener.com/token-pairs/v1/arbitrum/0x1234abcd00000000000000000000000000005678",
+   "observed_at": "2026-12-07T11:58:00Z"
+  },
+  "market_cap_usd": {
+   "valor": 4200000.0,
+   "source_url": "https://api.coingecko.com/api/v3/coins/arbitrum-one/contract/0x1234abcd00000000000000000000000000005678",
+   "observed_at": "2026-12-07T11:58:00Z"
+  },
+  "fdv_usd": {
+   "valor": 12500000.0,
+   "source_url": "https://api.coingecko.com/api/v3/coins/arbitrum-one/contract/0x1234abcd00000000000000000000000000005678",
+   "observed_at": "2026-12-07T11:58:00Z"
+  },
+  "oferta_circulante": {
+   "valor": 336000000.0,
+   "source_url": "https://api.coingecko.com/api/v3/coins/arbitrum-one/contract/0x1234abcd00000000000000000000000000005678",
+   "observed_at": "2026-12-07T11:58:00Z"
+  },
+  "oferta_total": {
+   "valor": 1000000000.0,
+   "source_url": "https://api.coingecko.com/api/v3/coins/arbitrum-one/contract/0x1234abcd00000000000000000000000000005678",
+   "observed_at": "2026-12-07T11:58:00Z"
+  },
+  "oferta_maxima": {
+   "valor": null,
+   "estado": "sem_dado",
+   "motivo": "max_supply nulo no CoinGecko",
+   "source_url": "https://api.coingecko.com/api/v3/coins/arbitrum-one/contract/0x1234abcd00000000000000000000000000005678",
+   "observed_at": "2026-12-07T11:58:00Z"
+  },
+  "volume_24h_usd": {
+   "valor": 85000.0,
+   "source_url": "https://api.dexscreener.com/token-pairs/v1/arbitrum/0x1234abcd00000000000000000000000000005678",
+   "observed_at": "2026-12-07T11:58:00Z"
+  },
+  "liquidez_soma_usd": {
+   "valor": 310000.0,
+   "source_url": "https://api.dexscreener.com/token-pairs/v1/arbitrum/0x1234abcd00000000000000000000000000005678",
+   "observed_at": "2026-12-07T11:58:00Z"
+  },
+  "liquidez_maior_par_usd": {
+   "valor": 240000.0,
+   "source_url": "https://api.dexscreener.com/token-pairs/v1/arbitrum/0x1234abcd00000000000000000000000000005678",
+   "observed_at": "2026-12-07T11:58:00Z"
+  },
+  "maior_par": {
+   "chain": "arbitrum",
+   "rede": "arbitrum",
+   "dex_id": "uniswap",
+   "versao": "v3",
+   "endereco_par": "0x9999000000000000000000000000000000000001",
+   "base_endereco": "0x1234abcd00000000000000000000000000005678",
+   "base_simbolo": "TSIN",
+   "preco_usd": 0.0125,
+   "liq_usd": 251000.0,
+   "liquidez": {
+    "reportada": 251000.0,
+    "recalculada": 240000.0,
+    "razao": 1.05,
+    "versao": "v3",
+    "inflada": false,
+    "conservadora": 240000.0,
+    "motivo_sem_dado": null
+   }
+  },
+  "pares": [
+   {
+    "chain": "arbitrum",
+    "dex_id": "uniswap",
+    "versao": "v3",
+    "endereco_par": "0x9999000000000000000000000000000000000001",
+    "base_endereco": "0x1234abcd00000000000000000000000000005678",
+    "preco_usd": 0.0125,
+    "liq_usd": 251000.0,
+    "vendas_24h": 140,
+    "compras_24h": 151
+   }
+  ],
+  "idade_dias": {
+   "valor": 412,
+   "source_url": "https://api.dexscreener.com/token-pairs/v1/arbitrum/0x1234abcd00000000000000000000000000005678",
+   "observed_at": "2026-12-07T11:58:00Z"
+  },
+  "promocao_paga": {
+   "valor": false,
+   "source_url": "https://api.dexscreener.com/orders/v1/arbitrum/0x1234abcd00000000000000000000000000005678",
+   "observed_at": "2026-12-07T11:58:00Z"
+  }
+ },
+ "onde_negociavel": {
+  "brasileira": [],
+  "estrangeira": [
+   "gate"
+  ],
+  "so_dex": false
+ },
+ "gate": {
+  "asset_key": "arbitrum:0x1234abcd00000000000000000000000000005678",
+  "modo": "investigar",
+  "veredito": "APROVADO",
+  "vetos": [],
+  "nao_verificado": [],
+  "rotulos": [
+   "sinal_nao_prova",
+   "sem_cobertura_honeypot"
+  ],
+  "requer_explicacao": [],
+  "etapas": {
+   "G0": {
+    "estado": "ok",
+    "brutos": {
+     "tem_codigo": true,
+     "decimals": 18,
+     "symbol": "TSIN"
+    },
+    "source_url": "https://arb1.arbitrum.io/rpc",
+    "observed_at": "2026-12-07T11:57:00Z"
+   },
+   "G1": {
+    "estado": "ok",
+    "brutos": {
+     "liq_razao_maior_par": 1.05,
+     "vendas_24h": 140,
+     "compras_24h": 151,
+     "fdv_liq": 40.3
+    },
+    "source_url": "https://api.dexscreener.com/token-pairs/v1/arbitrum/0x1234abcd00000000000000000000000000005678",
+    "observed_at": "2026-12-07T11:58:00Z"
+   },
+   "G2": {
+    "estado": "ok",
+    "brutos": {
+     "hack_180d": false,
+     "protocolo_morto": false
+    },
+    "source_url": "https://api.llama.fi/hacks",
+    "observed_at": "2026-12-07T11:58:00Z"
+   },
+   "G3": {
+    "estado": "ok",
+    "brutos": {
+     "is_honeypot": 0,
+     "buy_tax": 0.0,
+     "sell_tax": 0.0,
+     "is_mintable": 0,
+     "owner_address": "",
+     "is_proxy": 0,
+     "holders_top10_pct": 41.2
+    },
+    "source_url": "https://api.gopluslabs.io/api/v1/token_security/42161?contract_addresses=0x1234abcd00000000000000000000000000005678",
+    "observed_at": "2026-12-07T11:58:00Z"
+   },
+   "G4": {
+    "estado": "nao_executado",
+    "brutos": {
+     "motivo": "arbitrum sem cobertura do honeypot.is"
+    },
+    "source_url": null,
+    "observed_at": null
+   },
+   "G5": {
+    "estado": "ok",
+    "brutos": {
+     "match": "exact_match",
+     "is_proxy": false
+    },
+    "source_url": "https://sourcify.dev/server/v2/contract/42161/0x1234abcd00000000000000000000000000005678?fields=proxyResolution,deployment",
+    "observed_at": "2026-12-07T11:58:00Z"
+   }
+  },
+  "chamadas": {
+   "goplus": 1,
+   "honeypot": 0,
+   "sourcify": 1,
+   "rpc": 3
+  },
+  "observed_at": "2026-12-07T11:58:00Z"
+ },
+ "fontes": [
+  {
+   "url": "https://api.dexscreener.com/token-pairs/v1/arbitrum/0x1234abcd00000000000000000000000000005678",
+   "sha256": "0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f",
+   "observed_at": "2026-12-07T11:58:00Z"
+  },
+  {
+   "url": "https://api.coingecko.com/api/v3/coins/arbitrum-one/contract/0x1234abcd00000000000000000000000000005678",
+   "sha256": "1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e",
+   "observed_at": "2026-12-07T11:58:00Z"
+  },
+  {
+   "url": "https://api.gopluslabs.io/api/v1/token_security/42161?contract_addresses=0x1234abcd00000000000000000000000000005678",
+   "sha256": "2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d",
+   "observed_at": "2026-12-07T11:58:00Z"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "lp_holder_count": "3",
+ "lp_holders": [
+  {
+   "address": "0x4444444444444444444444444444444444444444",
+   "tag": "",
+   "is_contract": 0,
+   "is_locked": 0,
+   "NFT_list": [
+    {
+     "NFT_id": "31",
+     "amount": "1"
+    }
+   ]
+  },
+  {
+   "address": "0x000000000000000000000000000000000000dead",
+   "tag": "",
+   "is_contract": 0,
+   "percent": "0.800000000000000000",
+   "is_locked": 0
+  },
+  {
+   "address": "0x9999999999999999999999999999999999999951",
+   "tag": "",
+   "is_contract": 0,
+   "percent": "0.700000000000000000",
+   "is_locked": 1
+  }
+ ]
+}

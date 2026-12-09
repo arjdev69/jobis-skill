@@ -1,0 +1,179 @@
+[
+ {
+  "chainId": "base",
+  "dexId": "uniswap",
+  "url": "https://dexscreener.example/base/0x5151515151515151515151515151515151515151",
+  "pairAddress": "0x5151515151515151515151515151515151515151",
+  "baseToken": {
+   "address": "0x1616161616161616161616161616161616161616",
+   "name": "Pouca",
+   "symbol": "POUCA"
+  },
+  "quoteToken": {
+   "address": "0x4242424242424242424242424242424242424242",
+   "name": "Wrapped",
+   "symbol": "WETH"
+  },
+  "priceNative": "1.6666666666666667e-05",
+  "priceUsd": "0.05",
+  "txns": {
+   "m5": {
+    "buys": 0,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 2,
+    "sells": 1
+   },
+   "h24": {
+    "buys": 40,
+    "sells": 35
+   }
+  },
+  "volume": {
+   "h24": 60000.0,
+   "h1": 2500.0
+  },
+  "priceChange": {
+   "h1": 0.5,
+   "h24": 2.0
+  },
+  "liquidity": {
+   "usd": 20000.0,
+   "base": 200000.0,
+   "quote": 3.3333333333333335
+  },
+  "fdv": 10000000.0,
+  "marketCap": 9000000.0,
+  "pairCreatedAt": 1770724800000,
+  "info": {
+   "imageUrl": "https://imagens.example/x.png",
+   "websites": [
+    {
+     "url": "https://golpe.example"
+    }
+   ]
+  },
+  "labels": [
+   "v2"
+  ]
+ },
+ {
+  "chainId": "base",
+  "dexId": "uniswap",
+  "url": "https://dexscreener.example/base/0x5252525252525252525252525252525252525252",
+  "pairAddress": "0x5252525252525252525252525252525252525252",
+  "baseToken": {
+   "address": "0xB1b1b1B1b1b1B1b1b1B1b1b1B1b1b1B1b1b1B1b1",
+   "name": "Beta",
+   "symbol": "BETA"
+  },
+  "quoteToken": {
+   "address": "0x4242424242424242424242424242424242424242",
+   "name": "Wrapped",
+   "symbol": "WETH"
+  },
+  "priceNative": "0.00013333333333333334",
+  "priceUsd": "0.4",
+  "txns": {
+   "m5": {
+    "buys": 0,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 2,
+    "sells": 1
+   },
+   "h24": {
+    "buys": 40,
+    "sells": 35
+   }
+  },
+  "volume": {
+   "h24": 60000.0,
+   "h1": 2500.0
+  },
+  "priceChange": {
+   "h1": 0.5,
+   "h24": 2.0
+  },
+  "liquidity": {
+   "usd": 600000.0,
+   "base": 750000.0,
+   "quote": 100.0
+  },
+  "fdv": 10000000.0,
+  "marketCap": 9000000.0,
+  "pairCreatedAt": 1765108800000,
+  "info": {
+   "imageUrl": "https://imagens.example/x.png",
+   "websites": [
+    {
+     "url": "https://golpe.example"
+    }
+   ]
+  },
+  "labels": [
+   "v3"
+  ]
+ },
+ {
+  "chainId": "base",
+  "dexId": "uniswap",
+  "url": "https://dexscreener.example/base/0x5353535353535353535353535353535353535353",
+  "pairAddress": "0x5353535353535353535353535353535353535353",
+  "baseToken": {
+   "address": "0xF1f1f1F1f1f1F1f1f1F1f1f1F1f1f1F1f1f1F1f1",
+   "name": "Zeta",
+   "symbol": "ZETA"
+  },
+  "quoteToken": {
+   "address": "0x4242424242424242424242424242424242424242",
+   "name": "Wrapped",
+   "symbol": "WETH"
+  },
+  "priceNative": "3.9999999999999996e-05",
+  "priceUsd": "0.12",
+  "txns": {
+   "m5": {
+    "buys": 0,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 2,
+    "sells": 1
+   },
+   "h24": {
+    "buys": 40,
+    "sells": 35
+   }
+  },
+  "volume": {
+   "h24": 60000.0,
+   "h1": 2500.0
+  },
+  "priceChange": {
+   "h1": 0.5,
+   "h24": 2.0
+  },
+  "liquidity": {
+   "usd": 200000.0,
+   "base": 833333.3333333334,
+   "quote": 33.333333333333336
+  },
+  "fdv": 10000000.0,
+  "marketCap": 9000000.0,
+  "pairCreatedAt": 1775044800000,
+  "info": {
+   "imageUrl": "https://imagens.example/x.png",
+   "websites": [
+    {
+     "url": "https://golpe.example"
+    }
+   ]
+  },
+  "labels": [
+   "v2"
+  ]
+ }
+]

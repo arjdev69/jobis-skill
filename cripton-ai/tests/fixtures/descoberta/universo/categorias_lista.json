@@ -1,0 +1,14 @@
+[
+ {
+  "category_id": "stablecoins",
+  "name": "Stablecoins"
+ },
+ {
+  "category_id": "wrapped-tokens",
+  "name": "Wrapped-Tokens"
+ },
+ {
+  "category_id": "decentralized-finance-defi",
+  "name": "DeFi"
+ }
+]

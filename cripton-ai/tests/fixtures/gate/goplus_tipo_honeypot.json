@@ -1,0 +1,74 @@
+{
+ "anti_whale_modifiable": "1",
+ "buy_tax": "0.02",
+ "can_take_back_ownership": "1",
+ "cannot_buy": "0",
+ "cannot_sell_all": "1",
+ "creator_address": "0x4444444444444444444444444444444444444444",
+ "creator_balance": "720000",
+ "creator_percent": "0.720000",
+ "external_call": "1",
+ "hidden_owner": "1",
+ "holder_count": "57",
+ "holders": [
+  {
+   "address": "0x4444444444444444444444444444444444444444",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "720000",
+   "percent": "0.720000000000000000",
+   "is_locked": 0
+  },
+  {
+   "address": "0x2222222222222222222222222222222222222222",
+   "tag": "",
+   "is_contract": 1,
+   "balance": "200000",
+   "percent": "0.200000000000000000",
+   "is_locked": 0
+  },
+  {
+   "address": "0x9999999999999999999999999999999999999904",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "30000",
+   "percent": "0.030000000000000000",
+   "is_locked": 0
+  }
+ ],
+ "honeypot_with_same_creator": "1",
+ "is_anti_whale": "1",
+ "is_blacklisted": "1",
+ "is_honeypot": "1",
+ "is_in_dex": "1",
+ "is_mintable": "1",
+ "is_open_source": "1",
+ "is_proxy": "0",
+ "is_whitelisted": "1",
+ "lp_holder_count": "1",
+ "lp_holders": [
+  {
+   "address": "0x4444444444444444444444444444444444444444",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "100",
+   "percent": "1.000000000000000000",
+   "is_locked": 0
+  }
+ ],
+ "lp_total_supply": "100",
+ "owner_address": "0x4444444444444444444444444444444444444444",
+ "owner_balance": "720000",
+ "owner_change_balance": "1",
+ "owner_percent": "0.720000",
+ "personal_slippage_modifiable": "1",
+ "selfdestruct": "0",
+ "sell_tax": "0.99",
+ "slippage_modifiable": "1",
+ "token_name": "Moeda Isca",
+ "token_symbol": "ISCA",
+ "total_supply": "1000000",
+ "trading_cooldown": "1",
+ "transfer_pausable": "1",
+ "transfer_tax": "0"
+}

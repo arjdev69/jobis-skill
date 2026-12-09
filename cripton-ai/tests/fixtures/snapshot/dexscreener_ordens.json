@@ -1,0 +1,23 @@
+{
+ "orders": [
+  {
+   "type": "tokenProfile",
+   "status": "approved",
+   "paymentTimestamp": 1764000000000
+  },
+  {
+   "type": "tokenAd",
+   "status": "cancelled",
+   "paymentTimestamp": 1764100000000
+  }
+ ],
+ "boosts": [
+  {
+   "chainId": "ethereum",
+   "tokenAddress": "0x1111111111111111111111111111111111111111",
+   "id": "boostsintetico1",
+   "amount": 10,
+   "paymentTimestamp": 1764500000000
+  }
+ ]
+}

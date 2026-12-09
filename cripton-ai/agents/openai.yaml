@@ -1,0 +1,7 @@
+interface:
+  display_name: "Cripton"
+  short_description: "Pesquisa cética de criptoativos, sem recomendação"
+  default_prompt: "Use $cripton investigar arbitrum:0x... para montar uma ficha rastreável com contratese."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,61 @@
+[
+ {
+  "chainId": "bsc",
+  "dexId": "pancakeswap",
+  "url": "https://dexscreener.example/bsc/0x4141414141414141414141414141414141414141",
+  "pairAddress": "0x4141414141414141414141414141414141414141",
+  "baseToken": {
+   "address": "0xC1c1c1C1c1c1C1c1c1C1c1c1C1c1c1C1c1c1C1c1",
+   "name": "Gama",
+   "symbol": "GAMA"
+  },
+  "quoteToken": {
+   "address": "0xBbbBbbBbbBbbBbbBbbBbbBbbBbbBbbBbbBbbBbbB",
+   "name": "Wrapped",
+   "symbol": "WBNB"
+  },
+  "priceNative": "0.0003333333333333334",
+  "priceUsd": "0.2",
+  "txns": {
+   "m5": {
+    "buys": 0,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 2,
+    "sells": 1
+   },
+   "h24": {
+    "buys": 40,
+    "sells": 35
+   }
+  },
+  "volume": {
+   "h24": 60000.0,
+   "h1": 2500.0
+  },
+  "priceChange": {
+   "h1": 0.5,
+   "h24": 2.0
+  },
+  "liquidity": {
+   "usd": 350000.0,
+   "base": 875000.0,
+   "quote": 291.6666666666667
+  },
+  "fdv": 10000000.0,
+  "marketCap": 9000000.0,
+  "pairCreatedAt": 1736164800000,
+  "info": {
+   "imageUrl": "https://imagens.example/x.png",
+   "websites": [
+    {
+     "url": "https://golpe.example"
+    }
+   ]
+  },
+  "labels": [
+   "v2"
+  ]
+ }
+]

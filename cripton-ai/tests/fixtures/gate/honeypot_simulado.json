@@ -1,0 +1,36 @@
+{
+ "token": {
+  "name": "Moeda Isca",
+  "symbol": "ISCA",
+  "decimals": 18,
+  "address": "0x1111111111111111111111111111111111111111",
+  "totalHolders": 57
+ },
+ "summary": {
+  "risk": "honeypot",
+  "riskLevel": 100,
+  "flags": [
+   {
+    "flag": "sell_blocked",
+    "severity": "critical"
+   }
+  ]
+ },
+ "simulationSuccess": true,
+ "honeypotResult": {
+  "isHoneypot": true,
+  "honeypotReason": "sell blocked"
+ },
+ "simulationResult": {
+  "buyTax": 2,
+  "sellTax": 100,
+  "transferTax": 0
+ },
+ "flags": [],
+ "contractCode": {
+  "openSource": true,
+  "rootOpenSource": true,
+  "isProxy": false,
+  "hasProxyCalls": false
+ }
+}

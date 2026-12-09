@@ -1,0 +1,120 @@
+[
+ {
+  "chainId": "arbitrum",
+  "dexId": "uniswap",
+  "url": "https://dexscreener.example/arbitrum/0x7272727272727272727272727272727272727272",
+  "pairAddress": "0x7272727272727272727272727272727272727272",
+  "baseToken": {
+   "address": "0x1414141414141414141414141414141414141414",
+   "name": "Fron",
+   "symbol": "FRON"
+  },
+  "quoteToken": {
+   "address": "0x8282828282828282828282828282828282828282",
+   "name": "Wrapped",
+   "symbol": "WETH"
+  },
+  "priceNative": "1.3333333333333333e-05",
+  "priceUsd": "0.04",
+  "txns": {
+   "m5": {
+    "buys": 0,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 2,
+    "sells": 1
+   },
+   "h24": {
+    "buys": 40,
+    "sells": 35
+   }
+  },
+  "volume": {
+   "h24": 60000.0,
+   "h1": 2500.0
+  },
+  "priceChange": {
+   "h1": 0.5,
+   "h24": 2.0
+  },
+  "liquidity": {
+   "usd": 110000.0,
+   "base": 1375000.0,
+   "quote": 18.333333333333332
+  },
+  "fdv": 10000000.0,
+  "marketCap": 9000000.0,
+  "pairCreatedAt": 1788004800000,
+  "info": {
+   "imageUrl": "https://imagens.example/x.png",
+   "websites": [
+    {
+     "url": "https://golpe.example"
+    }
+   ]
+  },
+  "labels": [
+   "v2"
+  ]
+ },
+ {
+  "chainId": "arbitrum",
+  "dexId": "sushiswap",
+  "url": "https://dexscreener.example/arbitrum/0x7979797979797979797979797979797979797979",
+  "pairAddress": "0x7979797979797979797979797979797979797979",
+  "baseToken": {
+   "address": "0x1414141414141414141414141414141414141414",
+   "name": "Fron",
+   "symbol": "FRON"
+  },
+  "quoteToken": {
+   "address": "0x8282828282828282828282828282828282828282",
+   "name": "Wrapped",
+   "symbol": "WETH"
+  },
+  "priceNative": "1.3333333333333333e-05",
+  "priceUsd": "0.04",
+  "txns": {
+   "m5": {
+    "buys": 0,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 2,
+    "sells": 1
+   },
+   "h24": {
+    "buys": 40,
+    "sells": 35
+   }
+  },
+  "volume": {
+   "h24": 60000.0,
+   "h1": 2500.0
+  },
+  "priceChange": {
+   "h1": 0.5,
+   "h24": 2.0
+  },
+  "liquidity": {
+   "usd": 40000.0,
+   "base": 500000.0,
+   "quote": 6.666666666666667
+  },
+  "fdv": 10000000.0,
+  "marketCap": 9000000.0,
+  "pairCreatedAt": 1788868800000,
+  "info": {
+   "imageUrl": "https://imagens.example/x.png",
+   "websites": [
+    {
+     "url": "https://golpe.example"
+    }
+   ]
+  },
+  "labels": [
+   "v3"
+  ]
+ }
+]

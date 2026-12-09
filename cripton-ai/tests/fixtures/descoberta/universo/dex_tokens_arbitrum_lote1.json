@@ -1,0 +1,179 @@
+[
+ {
+  "chainId": "arbitrum",
+  "dexId": "uniswap",
+  "url": "https://dexscreener.example/arbitrum/0x7171717171717171717171717171717171717171",
+  "pairAddress": "0x7171717171717171717171717171717171717171",
+  "baseToken": {
+   "address": "0x1212121212121212121212121212121212121212",
+   "name": "Jov",
+   "symbol": "JOV"
+  },
+  "quoteToken": {
+   "address": "0x8282828282828282828282828282828282828282",
+   "name": "Wrapped",
+   "symbol": "WETH"
+  },
+  "priceNative": "2.3333333333333336e-05",
+  "priceUsd": "0.07",
+  "txns": {
+   "m5": {
+    "buys": 0,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 2,
+    "sells": 1
+   },
+   "h24": {
+    "buys": 40,
+    "sells": 35
+   }
+  },
+  "volume": {
+   "h24": 60000.0,
+   "h1": 2500.0
+  },
+  "priceChange": {
+   "h1": 0.5,
+   "h24": 2.0
+  },
+  "liquidity": {
+   "usd": 300000.0,
+   "base": 2142857.1428571427,
+   "quote": 50.0
+  },
+  "fdv": 10000000.0,
+  "marketCap": 9000000.0,
+  "pairCreatedAt": 1795780800000,
+  "info": {
+   "imageUrl": "https://imagens.example/x.png",
+   "websites": [
+    {
+     "url": "https://golpe.example"
+    }
+   ]
+  },
+  "labels": [
+   "v2"
+  ]
+ },
+ {
+  "chainId": "arbitrum",
+  "dexId": "uniswap",
+  "url": "https://dexscreener.example/arbitrum/0x7272727272727272727272727272727272727272",
+  "pairAddress": "0x7272727272727272727272727272727272727272",
+  "baseToken": {
+   "address": "0x1414141414141414141414141414141414141414",
+   "name": "Fron",
+   "symbol": "FRON"
+  },
+  "quoteToken": {
+   "address": "0x8282828282828282828282828282828282828282",
+   "name": "Wrapped",
+   "symbol": "WETH"
+  },
+  "priceNative": "1.3333333333333333e-05",
+  "priceUsd": "0.04",
+  "txns": {
+   "m5": {
+    "buys": 0,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 2,
+    "sells": 1
+   },
+   "h24": {
+    "buys": 40,
+    "sells": 35
+   }
+  },
+  "volume": {
+   "h24": 60000.0,
+   "h1": 2500.0
+  },
+  "priceChange": {
+   "h1": 0.5,
+   "h24": 2.0
+  },
+  "liquidity": {
+   "usd": 110000.0,
+   "base": 1375000.0,
+   "quote": 18.333333333333332
+  },
+  "fdv": 10000000.0,
+  "marketCap": 9000000.0,
+  "pairCreatedAt": 1788004800000,
+  "info": {
+   "imageUrl": "https://imagens.example/x.png",
+   "websites": [
+    {
+     "url": "https://golpe.example"
+    }
+   ]
+  },
+  "labels": [
+   "v2"
+  ]
+ },
+ {
+  "chainId": "arbitrum",
+  "dexId": "uniswap",
+  "url": "https://dexscreener.example/arbitrum/0x7373737373737373737373737373737373737373",
+  "pairAddress": "0x7373737373737373737373737373737373737373",
+  "baseToken": {
+   "address": "0x1515151515151515151515151515151515151515",
+   "name": "Theta",
+   "symbol": "THETA"
+  },
+  "quoteToken": {
+   "address": "0x8282828282828282828282828282828282828282",
+   "name": "Wrapped",
+   "symbol": "WETH"
+  },
+  "priceNative": "9.999999999999999e-06",
+  "priceUsd": "0.03",
+  "txns": {
+   "m5": {
+    "buys": 0,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 2,
+    "sells": 1
+   },
+   "h24": {
+    "buys": 40,
+    "sells": 35
+   }
+  },
+  "volume": {
+   "h24": 60000.0,
+   "h1": 2500.0
+  },
+  "priceChange": {
+   "h1": 0.5,
+   "h24": 2.0
+  },
+  "liquidity": {
+   "usd": 400000.0,
+   "base": 6666666.666666667,
+   "quote": 66.66666666666667
+  },
+  "fdv": 10000000.0,
+  "marketCap": 9000000.0,
+  "pairCreatedAt": 1791460800000,
+  "info": {
+   "imageUrl": "https://imagens.example/x.png",
+   "websites": [
+    {
+     "url": "https://golpe.example"
+    }
+   ]
+  },
+  "labels": [
+   "v3"
+  ]
+ }
+]
