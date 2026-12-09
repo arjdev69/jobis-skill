@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDD de Projeto"
+  short_description: "Elabora SDDs de projetos do discovery ao encerramento"
+  default_prompt: "Ajude-me a transformar esta ideia em um SDD de ponta a ponta, da validação do problema à operação e ao encerramento."

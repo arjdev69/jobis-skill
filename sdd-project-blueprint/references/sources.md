@@ -1,0 +1,19 @@
+# Fontes e proveniência
+
+Pesquisa realizada em 2026-12-09. Materiais de comunidade e páginas de curso podem exigir associação ou login; apenas conteúdo público foi consultado. A skill não afirma representar a Tech Leads Club nem reproduz integralmente suas metodologias.
+
+## Tech Leads Club: fontes primárias
+
+- [Tech Leads Club — Spec-Driven Development, apresentação do TLC Share Day #05](https://www.youtube.com/watch?v=sUDP1eH1rtI). A descrição pública apresenta especificação, planejamento técnico e tarefas antes da implementação; destaca redução de ambiguidade, limites claros para agentes e revisão humana. Os tópicos públicos listados incluem constituição/guardrails, transformar ticket em spec, planejamento baseado no código e decomposição em tarefas. O vídeo não foi transcrito integralmente nesta pesquisa.
+- [Tech Leads Club — repositório Agent Skills](https://github.com/tech-leads-club/agent-skills). O projeto organiza skills com `SKILL.md`, templates e referências, e declara uso de progressive disclosure. A skill pública [tlc-spec-driven](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/%28development%29/tlc-spec-driven/SKILL.md) descreve Specify → Design → Tasks → Execute e adapta a profundidade à complexidade; a especificação enfatiza critérios mensuráveis e dimensões implícitas como falhas, repetição, autorização, concorrência, retenção e observabilidade. A skill [tlc-spec-lean](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/%28development%29/tlc-spec-lean/SKILL.md) apresenta plano revisado, construção por slices e verificação independente.
+- [Tech Leads Club — exemplo público de projeto NJ MMO](https://github.com/tech-leads-club/nj-mmo). O README descreve um projeto orientado por roadmap em fases, com `.specs/ROADMAP.md`, estado/decisões e um conjunto de artefatos por fase (`spec.md`, `design.md`, `tasks.md`, `validation.md`). O exemplo também declara Planner → Implementer → Verifier e critérios de qualidade por fase. É um caso específico, não uma regra universal.
+- [Tech Leads Club — Liderança de Projetos para Devs](https://www.techleads.club/c/lideranca-de-projetos-para-devs/sections/806199/lessons/3064572). A página pública lista preparação e planejamento, roadmap e backlog, liderança de mudanças arquiteturais, estimativas, mudança de escopo, CI/CD e execução; o conteúdo integral das aulas não estava disponível publicamente nesta pesquisa.
+- [Tech Leads Club — post público sobre SDD](https://pt.linkedin.com/posts/tech-leads-club_spec-driven-development-n%C3%A3o-%C3%A9-uma-ferramenta-activity-7432856881825669120-Q4ZA). Resume a palestra como especificação, planejamento técnico e tarefas antes da implementação, com foco em critérios, limites para agentes e redução de desalinhamento.
+- [Tech Leads Club — página pública do ecossistema e cursos](https://comece.techleads.club/). A descrição de cursos menciona discovery, levantamento de requisitos, Lean Inception, Design Doc/TDD, backlog e workflow. O conteúdo completo de cursos e comunidade não foi consultado por exigir acesso.
+
+## Como as fontes foram aplicadas
+
+- Mantive a progressão entre intenção, especificação, design, planejamento de entrega e verificação, adotando profundidade variável em vez de exigir artefatos completos para qualquer ideia.
+- Estendi a estrutura para o ciclo de projeto pedido: validação de oportunidade, opções, escopo e stakeholders no início; requisitos, arquitetura, riscos, marcos e validação no meio; lançamento, operação, medição e encerramento no fim.
+- Mantive critérios rastreáveis e decisões abertas visíveis. Um documento pode orientar agentes, mas aprovação, ownership e autorização continuam com as pessoas responsáveis.
+- Os templates são síntese própria. Os links servem para atribuir a influência e permitir revisão das fontes; não são dependências necessárias para usar a skill.
