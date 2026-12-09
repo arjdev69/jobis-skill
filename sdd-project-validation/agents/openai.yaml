@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validação de SDD"
+  short_description: "Avalia qualidade e prontidão do SDD"
+  default_prompt: "Use $sdd-project-validation para revisar este SDD, apontar lacunas com evidência e avaliar se está pronto para decisão ou execução."

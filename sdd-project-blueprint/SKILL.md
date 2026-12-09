@@ -1,6 +1,6 @@
 ---
 name: sdd-project-blueprint
-description: Elabora e revisa um Software Design Document para transformar uma ideia de software em um projeto viável e executável, cobrindo discovery, escopo, requisitos, solução, entrega, lançamento, operação e encerramento. Use quando a pessoa disser "transforme esta ideia em um SDD", "estruture o projeto de ponta a ponta" ou "prepare o design doc do projeto". Não use para implementar o projeto, criar apenas uma especificação isolada de feature ou fazer somente uma análise de arquitetura.
+description: Elabora ou continua um Software Design Document para transformar uma ideia de software em um projeto viável e executável, cobrindo discovery, escopo, requisitos, solução, entrega, lançamento, operação e encerramento. Use quando a pessoa disser "transforme esta ideia em um SDD", "estruture o projeto de ponta a ponta" ou "prepare o design doc do projeto". Não use para validar independentemente um SDD existente (use sdd-project-validation), implementar o projeto, criar apenas uma especificação isolada de feature ou fazer somente uma análise de arquitetura.
 metadata:
   short-description: SDD de projeto do discovery ao encerramento
 ---
@@ -27,7 +27,8 @@ Este trabalho produz um SDD revisável. Não implemente, publique, crie tickets 
 
 1. **Criar**: a pessoa traz uma ideia, oportunidade ou problema sem SDD aprovado. Conduza a descoberta e gere um rascunho completo no nível de detalhe adequado.
 2. **Continuar**: existe um documento ou decisão anterior. Leia os artefatos e o contexto relevantes, preserve decisões confirmadas e atualize apenas o que mudou; registre alterações e impactos.
-3. **Revisar**: a pessoa pede crítica ou validação de um SDD. Avalie lacunas, inconsistências, riscos, verificabilidade, viabilidade e rastreabilidade sem reescrever decisões como se estivessem aprovadas.
+
+Para uma avaliação independente de um SDD existente, use `sdd-project-validation` quando essa skill estiver disponível. Não misture criação/alteração do documento com o parecer de validação.
 
 Se o repositório ou destino do documento estiver claro, examine primeiro os arquivos relevantes, instruções locais, arquitetura existente, convenções, requisitos e decisões do projeto. Para uma ideia greenfield sem repositório, não invente estado atual. Respeite o destino indicado pela pessoa; se nenhum destino fizer sentido, apresente o documento na conversa ou proponha um local antes de criar estruturas extensas.
 
