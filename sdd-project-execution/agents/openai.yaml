@@ -1,0 +1,4 @@
+interface:
+  display_name: "Execução de SDD"
+  short_description: "Executa um SDD aprovado com gates e evidências"
+  default_prompt: "Use $sdd-project-execution para executar este SDD aprovado neste projeto, respeitando o escopo, registrando progresso e validando cada fatia."
