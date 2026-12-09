@@ -1,0 +1,138 @@
+{
+ "anti_whale_modifiable": "0",
+ "buy_tax": "0",
+ "can_take_back_ownership": "0",
+ "cannot_buy": "0",
+ "cannot_sell_all": "0",
+ "creator_address": "0x9999999999999999999999999999999999999901",
+ "creator_balance": "1000",
+ "creator_percent": "0.001000",
+ "external_call": "0",
+ "hidden_owner": "0",
+ "holder_count": "4321",
+ "holders": [
+  {
+   "address": "0x0000000000000000000000000000000000009100",
+   "tag": "",
+   "is_contract": 1,
+   "balance": "81000.0",
+   "percent": "0.081000000000000003",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009101",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "64000.0",
+   "percent": "0.064000000000000001",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009102",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "52000.0",
+   "percent": "0.051999999999999998",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009103",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "40000.0",
+   "percent": "0.040000000000000001",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009104",
+   "tag": "",
+   "is_contract": 1,
+   "balance": "33000.0",
+   "percent": "0.033000000000000002",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009105",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "29000.0",
+   "percent": "0.029000000000000001",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009106",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "21000.0",
+   "percent": "0.021000000000000001",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009107",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "18000.0",
+   "percent": "0.017999999999999999",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009108",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "12000.0",
+   "percent": "0.012000000000000000",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009109",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "10000.0",
+   "percent": "0.010000000000000000",
+   "is_locked": 0
+  }
+ ],
+ "honeypot_with_same_creator": "0",
+ "is_anti_whale": "0",
+ "is_blacklisted": "0",
+ "is_honeypot": "0",
+ "is_in_dex": "1",
+ "is_mintable": "0",
+ "is_open_source": "1",
+ "is_proxy": "0",
+ "is_whitelisted": "0",
+ "lp_holder_count": "2",
+ "lp_holders": [
+  {
+   "address": "0x000000000000000000000000000000000000dead",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "990.5",
+   "percent": "0.990500000000000000",
+   "is_locked": 0
+  },
+  {
+   "address": "0x9999999999999999999999999999999999999902",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "9.5",
+   "percent": "0.009500000000000000",
+   "is_locked": 0
+  }
+ ],
+ "lp_total_supply": "1000",
+ "owner_address": "",
+ "owner_balance": "0",
+ "owner_change_balance": "0",
+ "owner_percent": "0",
+ "personal_slippage_modifiable": "0",
+ "selfdestruct": "0",
+ "sell_tax": "0",
+ "slippage_modifiable": "0",
+ "token_name": "Token Sintetico",
+ "token_symbol": "TKN",
+ "total_supply": "1000000",
+ "trading_cooldown": "0",
+ "transfer_pausable": "0",
+ "transfer_tax": "0"
+}

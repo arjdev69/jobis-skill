@@ -1,0 +1,25 @@
+{
+ "proxyResolution": {
+  "isProxy": true,
+  "proxyType": "EIP1967Proxy",
+  "implementations": [
+   {
+    "address": "0x7777777777777777777777777777777777777777",
+    "name": "TokenSinteticoV2"
+   }
+  ]
+ },
+ "deployment": {
+  "transactionHash": "0xcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+  "blockNumber": "2345678",
+  "transactionIndex": "1",
+  "deployer": "0x4444444444444444444444444444444444444444"
+ },
+ "matchId": "100002",
+ "creationMatch": "match",
+ "runtimeMatch": "match",
+ "verifiedAt": "2025-02-01T00:00:00Z",
+ "match": "match",
+ "chainId": "1",
+ "address": "0x1111111111111111111111111111111111111111"
+}

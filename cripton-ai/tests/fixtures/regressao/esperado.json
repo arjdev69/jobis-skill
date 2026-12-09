@@ -1,0 +1,2514 @@
+{
+ "ativos": {
+  "arbitrum_sem_honeypot_is": {
+   "cenarios": {
+    "multiplos": [
+     2,
+     5,
+     10
+    ],
+    "ocultos": [],
+    "slippage_impacto_pct": 0.33123253720136747,
+    "usd_brl": 5.4
+   },
+   "cobertura": {
+    "com_fonte_primaria": 12,
+    "itens": [
+     {
+      "campo": "identidade",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.preco_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.market_cap_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.fdv_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_circulante",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_total",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_maxima",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.volume_24h_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_soma_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_maior_par_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.idade_dias",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "gate",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "mecanismo_valor",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.fundamentos",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.tokenomics",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.crescimento",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.adocao",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.liquidez",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.seguranca",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.atencao",
+      "estado": "sem_dado"
+     }
+    ],
+    "obrigatorios": 22,
+    "sem_dado": [
+     "mecanismo_valor",
+     "catalisadores",
+     "rubrica.fundamentos",
+     "rubrica.tokenomics",
+     "rubrica.crescimento",
+     "rubrica.catalisadores",
+     "rubrica.adocao",
+     "rubrica.liquidez",
+     "rubrica.seguranca",
+     "rubrica.atencao"
+    ],
+    "texto": "12 de 22 campos obrigatórios com fonte primária"
+   },
+   "codigo_validacao_rascunho": 0,
+   "gate": {
+    "nao_verificado": [],
+    "requer_explicacao": [],
+    "rotulos": [
+     "promocao_paga",
+     "protocolo_sem_dado_defillama",
+     "sem_cobertura_honeypot",
+     "sinal_nao_prova"
+    ],
+    "veredito": "APROVADO",
+    "vetos": []
+   },
+   "identidade_confirmada": true,
+   "lacunas": [
+    "sem dado: mecanismo_valor",
+    "sem dado: catalisadores",
+    "sem dado: rubrica.fundamentos",
+    "sem dado: rubrica.tokenomics",
+    "sem dado: rubrica.crescimento",
+    "sem dado: rubrica.catalisadores",
+    "sem dado: rubrica.adocao",
+    "sem dado: rubrica.liquidez",
+    "sem dado: rubrica.seguranca",
+    "sem dado: rubrica.atencao",
+    "protocolo sem dado no DefiLlama: hack nos últimos 180 dias, rugged e deprecated não verificados (G2)",
+    "volume possivelmente inflado (wash trading): sem fonte gratuita para verificar"
+   ],
+   "mercado": {
+    "fdv_usd": 10000000.0,
+    "idade_dias": 1118.57,
+    "liquidez_maior_par_usd": 300000.0,
+    "liquidez_soma_usd": 300000.0,
+    "market_cap_usd": 5000000.0,
+    "oferta_circulante": 2500000.0,
+    "oferta_maxima": 5000000.0,
+    "oferta_total": 5000000.0,
+    "preco_usd": 2.0,
+    "promocao_paga": true,
+    "volume_24h_usd": 250000.0
+   },
+   "pendencias_gate": []
+  },
+  "honeypot_simulado": {
+   "cenarios": {
+    "multiplos": [
+     2,
+     5,
+     10
+    ],
+    "ocultos": [],
+    "slippage_impacto_pct": 0.33123253720136747,
+    "usd_brl": 5.4
+   },
+   "cobertura": {
+    "com_fonte_primaria": 12,
+    "itens": [
+     {
+      "campo": "identidade",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.preco_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.market_cap_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.fdv_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_circulante",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_total",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_maxima",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.volume_24h_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_soma_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_maior_par_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.idade_dias",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "gate",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "mecanismo_valor",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.fundamentos",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.tokenomics",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.crescimento",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.adocao",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.liquidez",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.seguranca",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.atencao",
+      "estado": "sem_dado"
+     }
+    ],
+    "obrigatorios": 22,
+    "sem_dado": [
+     "mecanismo_valor",
+     "catalisadores",
+     "rubrica.fundamentos",
+     "rubrica.tokenomics",
+     "rubrica.crescimento",
+     "rubrica.catalisadores",
+     "rubrica.adocao",
+     "rubrica.liquidez",
+     "rubrica.seguranca",
+     "rubrica.atencao"
+    ],
+    "texto": "12 de 22 campos obrigatórios com fonte primária"
+   },
+   "codigo_validacao_rascunho": 0,
+   "gate": {
+    "nao_verificado": [],
+    "requer_explicacao": [
+     "requer_explicacao:blacklist_com_owner",
+     "requer_explicacao:mint_com_owner",
+     "requer_explicacao:owner_change_balance",
+     "requer_explicacao:pausa_com_owner",
+     "requer_explicacao:slippage_modifiable"
+    ],
+    "rotulos": [
+     "promocao_paga",
+     "protocolo_sem_dado_defillama",
+     "sinal_nao_prova"
+    ],
+    "veredito": "VETO",
+    "vetos": [
+     "G_CONCENTRACAO",
+     "G_GOPLUS_CANNOT_SELL_ALL",
+     "G_GOPLUS_CAN_TAKE_BACK_OWNERSHIP",
+     "G_GOPLUS_HIDDEN_OWNER",
+     "G_GOPLUS_HONEYPOT_WITH_SAME_CREATOR",
+     "G_GOPLUS_IS_HONEYPOT",
+     "G_HONEYPOT_SIMULADO",
+     "G_LP_DESTRAVADO",
+     "G_SO_COMPRAS",
+     "G_TAXA_ALTA",
+     "G_TAXA_VENDA_ALTA"
+    ]
+   },
+   "identidade_confirmada": true,
+   "lacunas": [
+    "sem dado: mecanismo_valor",
+    "sem dado: catalisadores",
+    "sem dado: rubrica.fundamentos",
+    "sem dado: rubrica.tokenomics",
+    "sem dado: rubrica.crescimento",
+    "sem dado: rubrica.catalisadores",
+    "sem dado: rubrica.adocao",
+    "sem dado: rubrica.liquidez",
+    "sem dado: rubrica.seguranca",
+    "sem dado: rubrica.atencao",
+    "protocolo sem dado no DefiLlama: hack nos últimos 180 dias, rugged e deprecated não verificados (G2)",
+    "volume possivelmente inflado (wash trading): sem fonte gratuita para verificar"
+   ],
+   "mercado": {
+    "fdv_usd": 10000000.0,
+    "idade_dias": 1118.57,
+    "liquidez_maior_par_usd": 300000.0,
+    "liquidez_soma_usd": 300000.0,
+    "market_cap_usd": 5000000.0,
+    "oferta_circulante": 2500000.0,
+    "oferta_maxima": 5000000.0,
+    "oferta_total": 5000000.0,
+    "preco_usd": 2.0,
+    "promocao_paga": true,
+    "volume_24h_usd": 250000.0
+   },
+   "pendencias_gate": [
+    "G_CONCENTRACAO",
+    "G_GOPLUS_CANNOT_SELL_ALL",
+    "G_GOPLUS_CAN_TAKE_BACK_OWNERSHIP",
+    "G_GOPLUS_HIDDEN_OWNER",
+    "G_GOPLUS_HONEYPOT_WITH_SAME_CREATOR",
+    "G_GOPLUS_IS_HONEYPOT",
+    "G_HONEYPOT_SIMULADO",
+    "G_LP_DESTRAVADO",
+    "G_SO_COMPRAS",
+    "G_TAXA_ALTA",
+    "G_TAXA_VENDA_ALTA",
+    "requer_explicacao:blacklist_com_owner",
+    "requer_explicacao:mint_com_owner",
+    "requer_explicacao:owner_change_balance",
+    "requer_explicacao:pausa_com_owner",
+    "requer_explicacao:slippage_modifiable"
+   ]
+  },
+  "honeypot_so_heuristica_g4b": {
+   "cenarios": {
+    "multiplos": [
+     2,
+     5,
+     10
+    ],
+    "ocultos": [],
+    "slippage_impacto_pct": 0.33123253720136747,
+    "usd_brl": 5.4
+   },
+   "cobertura": {
+    "com_fonte_primaria": 11,
+    "itens": [
+     {
+      "campo": "identidade",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.preco_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.market_cap_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.fdv_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_circulante",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_total",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_maxima",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.volume_24h_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_soma_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_maior_par_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.idade_dias",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "gate",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "mecanismo_valor",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.fundamentos",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.tokenomics",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.crescimento",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.adocao",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.liquidez",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.seguranca",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.atencao",
+      "estado": "sem_dado"
+     }
+    ],
+    "obrigatorios": 22,
+    "sem_dado": [
+     "gate",
+     "mecanismo_valor",
+     "catalisadores",
+     "rubrica.fundamentos",
+     "rubrica.tokenomics",
+     "rubrica.crescimento",
+     "rubrica.catalisadores",
+     "rubrica.adocao",
+     "rubrica.liquidez",
+     "rubrica.seguranca",
+     "rubrica.atencao"
+    ],
+    "texto": "11 de 22 campos obrigatórios com fonte primária"
+   },
+   "codigo_validacao_rascunho": 0,
+   "gate": {
+    "nao_verificado": [
+     "NV_HONEYPOT_HEURISTICA"
+    ],
+    "requer_explicacao": [],
+    "rotulos": [
+     "promocao_paga",
+     "protocolo_sem_dado_defillama",
+     "sinal_nao_prova"
+    ],
+    "veredito": "NAO_VERIFICADO",
+    "vetos": []
+   },
+   "identidade_confirmada": true,
+   "lacunas": [
+    "sem dado: gate",
+    "sem dado: mecanismo_valor",
+    "sem dado: catalisadores",
+    "sem dado: rubrica.fundamentos",
+    "sem dado: rubrica.tokenomics",
+    "sem dado: rubrica.crescimento",
+    "sem dado: rubrica.catalisadores",
+    "sem dado: rubrica.adocao",
+    "sem dado: rubrica.liquidez",
+    "sem dado: rubrica.seguranca",
+    "sem dado: rubrica.atencao",
+    "protocolo sem dado no DefiLlama: hack nos últimos 180 dias, rugged e deprecated não verificados (G2)",
+    "volume possivelmente inflado (wash trading): sem fonte gratuita para verificar"
+   ],
+   "mercado": {
+    "fdv_usd": 10000000.0,
+    "idade_dias": 1118.57,
+    "liquidez_maior_par_usd": 300000.0,
+    "liquidez_soma_usd": 300000.0,
+    "market_cap_usd": 5000000.0,
+    "oferta_circulante": 2500000.0,
+    "oferta_maxima": 5000000.0,
+    "oferta_total": 5000000.0,
+    "preco_usd": 2.0,
+    "promocao_paga": true,
+    "volume_24h_usd": 250000.0
+   },
+   "pendencias_gate": [
+    "NV_HONEYPOT_HEURISTICA"
+   ]
+  },
+  "limpo_ethereum": {
+   "cenarios": {
+    "multiplos": [
+     2,
+     5,
+     10
+    ],
+    "ocultos": [],
+    "slippage_impacto_pct": 0.33123253720136747,
+    "usd_brl": 5.4
+   },
+   "cobertura": {
+    "com_fonte_primaria": 12,
+    "itens": [
+     {
+      "campo": "identidade",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.preco_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.market_cap_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.fdv_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_circulante",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_total",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_maxima",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.volume_24h_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_soma_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_maior_par_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.idade_dias",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "gate",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "mecanismo_valor",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.fundamentos",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.tokenomics",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.crescimento",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.adocao",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.liquidez",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.seguranca",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.atencao",
+      "estado": "sem_dado"
+     }
+    ],
+    "obrigatorios": 22,
+    "sem_dado": [
+     "mecanismo_valor",
+     "catalisadores",
+     "rubrica.fundamentos",
+     "rubrica.tokenomics",
+     "rubrica.crescimento",
+     "rubrica.catalisadores",
+     "rubrica.adocao",
+     "rubrica.liquidez",
+     "rubrica.seguranca",
+     "rubrica.atencao"
+    ],
+    "texto": "12 de 22 campos obrigatórios com fonte primária"
+   },
+   "codigo_validacao_rascunho": 0,
+   "gate": {
+    "nao_verificado": [],
+    "requer_explicacao": [],
+    "rotulos": [
+     "promocao_paga",
+     "protocolo_sem_dado_defillama",
+     "sinal_nao_prova"
+    ],
+    "veredito": "APROVADO",
+    "vetos": []
+   },
+   "identidade_confirmada": true,
+   "lacunas": [
+    "sem dado: mecanismo_valor",
+    "sem dado: catalisadores",
+    "sem dado: rubrica.fundamentos",
+    "sem dado: rubrica.tokenomics",
+    "sem dado: rubrica.crescimento",
+    "sem dado: rubrica.catalisadores",
+    "sem dado: rubrica.adocao",
+    "sem dado: rubrica.liquidez",
+    "sem dado: rubrica.seguranca",
+    "sem dado: rubrica.atencao",
+    "protocolo sem dado no DefiLlama: hack nos últimos 180 dias, rugged e deprecated não verificados (G2)",
+    "volume possivelmente inflado (wash trading): sem fonte gratuita para verificar"
+   ],
+   "mercado": {
+    "fdv_usd": 10000000.0,
+    "idade_dias": 1118.57,
+    "liquidez_maior_par_usd": 300000.0,
+    "liquidez_soma_usd": 300000.0,
+    "market_cap_usd": 5000000.0,
+    "oferta_circulante": 2500000.0,
+    "oferta_maxima": 5000000.0,
+    "oferta_total": 5000000.0,
+    "preco_usd": 2.0,
+    "promocao_paga": true,
+    "volume_24h_usd": 250000.0
+   },
+   "pendencias_gate": []
+  },
+  "lp_nft_com_poeira_destravada_v2_maior_m4b": {
+   "cenarios": {
+    "multiplos": [
+     2,
+     5,
+     10
+    ],
+    "ocultos": [],
+    "slippage_impacto_pct": 0.33123253720136747,
+    "usd_brl": 5.4
+   },
+   "cobertura": {
+    "com_fonte_primaria": 11,
+    "itens": [
+     {
+      "campo": "identidade",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.preco_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.market_cap_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.fdv_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_circulante",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_total",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_maxima",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.volume_24h_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_soma_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_maior_par_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.idade_dias",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "gate",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "mecanismo_valor",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.fundamentos",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.tokenomics",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.crescimento",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.adocao",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.liquidez",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.seguranca",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.atencao",
+      "estado": "sem_dado"
+     }
+    ],
+    "obrigatorios": 22,
+    "sem_dado": [
+     "gate",
+     "mecanismo_valor",
+     "catalisadores",
+     "rubrica.fundamentos",
+     "rubrica.tokenomics",
+     "rubrica.crescimento",
+     "rubrica.catalisadores",
+     "rubrica.adocao",
+     "rubrica.liquidez",
+     "rubrica.seguranca",
+     "rubrica.atencao"
+    ],
+    "texto": "11 de 22 campos obrigatórios com fonte primária"
+   },
+   "codigo_validacao_rascunho": 0,
+   "gate": {
+    "nao_verificado": [
+     "NV_GOPLUS_CAMPOS_NULOS"
+    ],
+    "requer_explicacao": [],
+    "rotulos": [
+     "promocao_paga",
+     "protocolo_sem_dado_defillama",
+     "sinal_nao_prova"
+    ],
+    "veredito": "NAO_VERIFICADO",
+    "vetos": []
+   },
+   "identidade_confirmada": true,
+   "lacunas": [
+    "sem dado: gate",
+    "sem dado: mecanismo_valor",
+    "sem dado: catalisadores",
+    "sem dado: rubrica.fundamentos",
+    "sem dado: rubrica.tokenomics",
+    "sem dado: rubrica.crescimento",
+    "sem dado: rubrica.catalisadores",
+    "sem dado: rubrica.adocao",
+    "sem dado: rubrica.liquidez",
+    "sem dado: rubrica.seguranca",
+    "sem dado: rubrica.atencao",
+    "protocolo sem dado no DefiLlama: hack nos últimos 180 dias, rugged e deprecated não verificados (G2)",
+    "volume possivelmente inflado (wash trading): sem fonte gratuita para verificar"
+   ],
+   "mercado": {
+    "fdv_usd": 10000000.0,
+    "idade_dias": 1118.57,
+    "liquidez_maior_par_usd": 300000.0,
+    "liquidez_soma_usd": 300000.0,
+    "market_cap_usd": 5000000.0,
+    "oferta_circulante": 2500000.0,
+    "oferta_maxima": 5000000.0,
+    "oferta_total": 5000000.0,
+    "preco_usd": 2.0,
+    "promocao_paga": true,
+    "volume_24h_usd": 250000.0
+   },
+   "pendencias_gate": [
+    "NV_GOPLUS_CAMPOS_NULOS"
+   ]
+  },
+  "lp_nft_queimada_49_e_destravada_1_v2_maior_m4c": {
+   "cenarios": {
+    "multiplos": [
+     2,
+     5,
+     10
+    ],
+    "ocultos": [],
+    "slippage_impacto_pct": 0.33123253720136747,
+    "usd_brl": 5.4
+   },
+   "cobertura": {
+    "com_fonte_primaria": 11,
+    "itens": [
+     {
+      "campo": "identidade",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.preco_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.market_cap_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.fdv_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_circulante",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_total",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_maxima",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.volume_24h_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_soma_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_maior_par_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.idade_dias",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "gate",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "mecanismo_valor",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.fundamentos",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.tokenomics",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.crescimento",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.adocao",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.liquidez",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.seguranca",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.atencao",
+      "estado": "sem_dado"
+     }
+    ],
+    "obrigatorios": 22,
+    "sem_dado": [
+     "gate",
+     "mecanismo_valor",
+     "catalisadores",
+     "rubrica.fundamentos",
+     "rubrica.tokenomics",
+     "rubrica.crescimento",
+     "rubrica.catalisadores",
+     "rubrica.adocao",
+     "rubrica.liquidez",
+     "rubrica.seguranca",
+     "rubrica.atencao"
+    ],
+    "texto": "11 de 22 campos obrigatórios com fonte primária"
+   },
+   "codigo_validacao_rascunho": 0,
+   "gate": {
+    "nao_verificado": [
+     "NV_GOPLUS_CAMPOS_NULOS"
+    ],
+    "requer_explicacao": [],
+    "rotulos": [
+     "promocao_paga",
+     "protocolo_sem_dado_defillama",
+     "sinal_nao_prova"
+    ],
+    "veredito": "NAO_VERIFICADO",
+    "vetos": []
+   },
+   "identidade_confirmada": true,
+   "lacunas": [
+    "sem dado: gate",
+    "sem dado: mecanismo_valor",
+    "sem dado: catalisadores",
+    "sem dado: rubrica.fundamentos",
+    "sem dado: rubrica.tokenomics",
+    "sem dado: rubrica.crescimento",
+    "sem dado: rubrica.catalisadores",
+    "sem dado: rubrica.adocao",
+    "sem dado: rubrica.liquidez",
+    "sem dado: rubrica.seguranca",
+    "sem dado: rubrica.atencao",
+    "protocolo sem dado no DefiLlama: hack nos últimos 180 dias, rugged e deprecated não verificados (G2)",
+    "volume possivelmente inflado (wash trading): sem fonte gratuita para verificar"
+   ],
+   "mercado": {
+    "fdv_usd": 10000000.0,
+    "idade_dias": 1118.57,
+    "liquidez_maior_par_usd": 300000.0,
+    "liquidez_soma_usd": 300000.0,
+    "market_cap_usd": 5000000.0,
+    "oferta_circulante": 2500000.0,
+    "oferta_maxima": 5000000.0,
+    "oferta_total": 5000000.0,
+    "preco_usd": 2.0,
+    "promocao_paga": true,
+    "volume_24h_usd": 250000.0
+   },
+   "pendencias_gate": [
+    "NV_GOPLUS_CAMPOS_NULOS"
+   ]
+  },
+  "lp_nft_soma_fungivel_acima_101_v2_maior_m4g": {
+   "cenarios": {
+    "multiplos": [
+     2,
+     5,
+     10
+    ],
+    "ocultos": [],
+    "slippage_impacto_pct": 0.33123253720136747,
+    "usd_brl": 5.4
+   },
+   "cobertura": {
+    "com_fonte_primaria": 11,
+    "itens": [
+     {
+      "campo": "identidade",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.preco_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.market_cap_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.fdv_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_circulante",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_total",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_maxima",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.volume_24h_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_soma_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_maior_par_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.idade_dias",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "gate",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "mecanismo_valor",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.fundamentos",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.tokenomics",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.crescimento",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.adocao",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.liquidez",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.seguranca",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.atencao",
+      "estado": "sem_dado"
+     }
+    ],
+    "obrigatorios": 22,
+    "sem_dado": [
+     "gate",
+     "mecanismo_valor",
+     "catalisadores",
+     "rubrica.fundamentos",
+     "rubrica.tokenomics",
+     "rubrica.crescimento",
+     "rubrica.catalisadores",
+     "rubrica.adocao",
+     "rubrica.liquidez",
+     "rubrica.seguranca",
+     "rubrica.atencao"
+    ],
+    "texto": "11 de 22 campos obrigatórios com fonte primária"
+   },
+   "codigo_validacao_rascunho": 0,
+   "gate": {
+    "nao_verificado": [
+     "NV_GOPLUS_CAMPOS_NULOS"
+    ],
+    "requer_explicacao": [],
+    "rotulos": [
+     "promocao_paga",
+     "protocolo_sem_dado_defillama",
+     "sinal_nao_prova"
+    ],
+    "veredito": "NAO_VERIFICADO",
+    "vetos": []
+   },
+   "identidade_confirmada": true,
+   "lacunas": [
+    "sem dado: gate",
+    "sem dado: mecanismo_valor",
+    "sem dado: catalisadores",
+    "sem dado: rubrica.fundamentos",
+    "sem dado: rubrica.tokenomics",
+    "sem dado: rubrica.crescimento",
+    "sem dado: rubrica.catalisadores",
+    "sem dado: rubrica.adocao",
+    "sem dado: rubrica.liquidez",
+    "sem dado: rubrica.seguranca",
+    "sem dado: rubrica.atencao",
+    "protocolo sem dado no DefiLlama: hack nos últimos 180 dias, rugged e deprecated não verificados (G2)",
+    "volume possivelmente inflado (wash trading): sem fonte gratuita para verificar"
+   ],
+   "mercado": {
+    "fdv_usd": 10000000.0,
+    "idade_dias": 1118.57,
+    "liquidez_maior_par_usd": 300000.0,
+    "liquidez_soma_usd": 300000.0,
+    "market_cap_usd": 5000000.0,
+    "oferta_circulante": 2500000.0,
+    "oferta_maxima": 5000000.0,
+    "oferta_total": 5000000.0,
+    "preco_usd": 2.0,
+    "promocao_paga": true,
+    "volume_24h_usd": 250000.0
+   },
+   "pendencias_gate": [
+    "NV_GOPLUS_CAMPOS_NULOS"
+   ]
+  },
+  "lp_v2_destravada_sozinha_lista_curta_m4e": {
+   "cenarios": {
+    "multiplos": [
+     2,
+     5,
+     10
+    ],
+    "ocultos": [],
+    "slippage_impacto_pct": 0.33123253720136747,
+    "usd_brl": 5.4
+   },
+   "cobertura": {
+    "com_fonte_primaria": 11,
+    "itens": [
+     {
+      "campo": "identidade",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.preco_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.market_cap_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.fdv_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_circulante",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_total",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_maxima",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.volume_24h_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_soma_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_maior_par_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.idade_dias",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "gate",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "mecanismo_valor",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.fundamentos",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.tokenomics",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.crescimento",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.adocao",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.liquidez",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.seguranca",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.atencao",
+      "estado": "sem_dado"
+     }
+    ],
+    "obrigatorios": 22,
+    "sem_dado": [
+     "gate",
+     "mecanismo_valor",
+     "catalisadores",
+     "rubrica.fundamentos",
+     "rubrica.tokenomics",
+     "rubrica.crescimento",
+     "rubrica.catalisadores",
+     "rubrica.adocao",
+     "rubrica.liquidez",
+     "rubrica.seguranca",
+     "rubrica.atencao"
+    ],
+    "texto": "11 de 22 campos obrigatórios com fonte primária"
+   },
+   "codigo_validacao_rascunho": 0,
+   "gate": {
+    "nao_verificado": [
+     "NV_GOPLUS_CAMPOS_NULOS"
+    ],
+    "requer_explicacao": [],
+    "rotulos": [
+     "promocao_paga",
+     "protocolo_sem_dado_defillama",
+     "sinal_nao_prova"
+    ],
+    "veredito": "NAO_VERIFICADO",
+    "vetos": []
+   },
+   "identidade_confirmada": true,
+   "lacunas": [
+    "sem dado: gate",
+    "sem dado: mecanismo_valor",
+    "sem dado: catalisadores",
+    "sem dado: rubrica.fundamentos",
+    "sem dado: rubrica.tokenomics",
+    "sem dado: rubrica.crescimento",
+    "sem dado: rubrica.catalisadores",
+    "sem dado: rubrica.adocao",
+    "sem dado: rubrica.liquidez",
+    "sem dado: rubrica.seguranca",
+    "sem dado: rubrica.atencao",
+    "protocolo sem dado no DefiLlama: hack nos últimos 180 dias, rugged e deprecated não verificados (G2)",
+    "volume possivelmente inflado (wash trading): sem fonte gratuita para verificar"
+   ],
+   "mercado": {
+    "fdv_usd": 10000000.0,
+    "idade_dias": 1118.57,
+    "liquidez_maior_par_usd": 300000.0,
+    "liquidez_soma_usd": 300000.0,
+    "market_cap_usd": 5000000.0,
+    "oferta_circulante": 2500000.0,
+    "oferta_maxima": 5000000.0,
+    "oferta_total": 5000000.0,
+    "preco_usd": 2.0,
+    "promocao_paga": true,
+    "volume_24h_usd": 250000.0
+   },
+   "pendencias_gate": [
+    "NV_GOPLUS_CAMPOS_NULOS"
+   ]
+  },
+  "lp_v2_distribuido_top_10_m4d": {
+   "cenarios": {
+    "multiplos": [
+     2,
+     5,
+     10
+    ],
+    "ocultos": [],
+    "slippage_impacto_pct": 0.33123253720136747,
+    "usd_brl": 5.4
+   },
+   "cobertura": {
+    "com_fonte_primaria": 12,
+    "itens": [
+     {
+      "campo": "identidade",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.preco_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.market_cap_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.fdv_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_circulante",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_total",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_maxima",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.volume_24h_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_soma_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_maior_par_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.idade_dias",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "gate",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "mecanismo_valor",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.fundamentos",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.tokenomics",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.crescimento",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.adocao",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.liquidez",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.seguranca",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.atencao",
+      "estado": "sem_dado"
+     }
+    ],
+    "obrigatorios": 22,
+    "sem_dado": [
+     "mecanismo_valor",
+     "catalisadores",
+     "rubrica.fundamentos",
+     "rubrica.tokenomics",
+     "rubrica.crescimento",
+     "rubrica.catalisadores",
+     "rubrica.adocao",
+     "rubrica.liquidez",
+     "rubrica.seguranca",
+     "rubrica.atencao"
+    ],
+    "texto": "12 de 22 campos obrigatórios com fonte primária"
+   },
+   "codigo_validacao_rascunho": 0,
+   "gate": {
+    "nao_verificado": [],
+    "requer_explicacao": [],
+    "rotulos": [
+     "promocao_paga",
+     "protocolo_sem_dado_defillama",
+     "sinal_nao_prova"
+    ],
+    "veredito": "APROVADO",
+    "vetos": []
+   },
+   "identidade_confirmada": true,
+   "lacunas": [
+    "sem dado: mecanismo_valor",
+    "sem dado: catalisadores",
+    "sem dado: rubrica.fundamentos",
+    "sem dado: rubrica.tokenomics",
+    "sem dado: rubrica.crescimento",
+    "sem dado: rubrica.catalisadores",
+    "sem dado: rubrica.adocao",
+    "sem dado: rubrica.liquidez",
+    "sem dado: rubrica.seguranca",
+    "sem dado: rubrica.atencao",
+    "protocolo sem dado no DefiLlama: hack nos últimos 180 dias, rugged e deprecated não verificados (G2)",
+    "volume possivelmente inflado (wash trading): sem fonte gratuita para verificar"
+   ],
+   "mercado": {
+    "fdv_usd": 10000000.0,
+    "idade_dias": 1118.57,
+    "liquidez_maior_par_usd": 300000.0,
+    "liquidez_soma_usd": 300000.0,
+    "market_cap_usd": 5000000.0,
+    "oferta_circulante": 2500000.0,
+    "oferta_maxima": 5000000.0,
+    "oferta_total": 5000000.0,
+    "preco_usd": 2.0,
+    "promocao_paga": true,
+    "volume_24h_usd": 250000.0
+   },
+   "pendencias_gate": []
+  },
+  "lp_v2_metade_queimada_fora_no_limite_m4d": {
+   "cenarios": {
+    "multiplos": [
+     2,
+     5,
+     10
+    ],
+    "ocultos": [],
+    "slippage_impacto_pct": 0.33123253720136747,
+    "usd_brl": 5.4
+   },
+   "cobertura": {
+    "com_fonte_primaria": 11,
+    "itens": [
+     {
+      "campo": "identidade",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.preco_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.market_cap_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.fdv_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_circulante",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_total",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_maxima",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.volume_24h_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_soma_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_maior_par_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.idade_dias",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "gate",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "mecanismo_valor",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.fundamentos",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.tokenomics",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.crescimento",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.adocao",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.liquidez",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.seguranca",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.atencao",
+      "estado": "sem_dado"
+     }
+    ],
+    "obrigatorios": 22,
+    "sem_dado": [
+     "gate",
+     "mecanismo_valor",
+     "catalisadores",
+     "rubrica.fundamentos",
+     "rubrica.tokenomics",
+     "rubrica.crescimento",
+     "rubrica.catalisadores",
+     "rubrica.adocao",
+     "rubrica.liquidez",
+     "rubrica.seguranca",
+     "rubrica.atencao"
+    ],
+    "texto": "11 de 22 campos obrigatórios com fonte primária"
+   },
+   "codigo_validacao_rascunho": 0,
+   "gate": {
+    "nao_verificado": [
+     "NV_GOPLUS_CAMPOS_NULOS"
+    ],
+    "requer_explicacao": [],
+    "rotulos": [
+     "promocao_paga",
+     "protocolo_sem_dado_defillama",
+     "sinal_nao_prova"
+    ],
+    "veredito": "NAO_VERIFICADO",
+    "vetos": []
+   },
+   "identidade_confirmada": true,
+   "lacunas": [
+    "sem dado: gate",
+    "sem dado: mecanismo_valor",
+    "sem dado: catalisadores",
+    "sem dado: rubrica.fundamentos",
+    "sem dado: rubrica.tokenomics",
+    "sem dado: rubrica.crescimento",
+    "sem dado: rubrica.catalisadores",
+    "sem dado: rubrica.adocao",
+    "sem dado: rubrica.liquidez",
+    "sem dado: rubrica.seguranca",
+    "sem dado: rubrica.atencao",
+    "protocolo sem dado no DefiLlama: hack nos últimos 180 dias, rugged e deprecated não verificados (G2)",
+    "volume possivelmente inflado (wash trading): sem fonte gratuita para verificar"
+   ],
+   "mercado": {
+    "fdv_usd": 10000000.0,
+    "idade_dias": 1118.57,
+    "liquidez_maior_par_usd": 300000.0,
+    "liquidez_soma_usd": 300000.0,
+    "market_cap_usd": 5000000.0,
+    "oferta_circulante": 2500000.0,
+    "oferta_maxima": 5000000.0,
+    "oferta_total": 5000000.0,
+    "preco_usd": 2.0,
+    "promocao_paga": true,
+    "volume_24h_usd": 250000.0
+   },
+   "pendencias_gate": [
+    "NV_GOPLUS_CAMPOS_NULOS"
+   ]
+  },
+  "lp_v2_poeira_sozinha_v2_maior_m4d": {
+   "cenarios": {
+    "multiplos": [
+     2,
+     5,
+     10
+    ],
+    "ocultos": [],
+    "slippage_impacto_pct": 0.33123253720136747,
+    "usd_brl": 5.4
+   },
+   "cobertura": {
+    "com_fonte_primaria": 11,
+    "itens": [
+     {
+      "campo": "identidade",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.preco_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.market_cap_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.fdv_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_circulante",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_total",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_maxima",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.volume_24h_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_soma_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_maior_par_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.idade_dias",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "gate",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "mecanismo_valor",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.fundamentos",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.tokenomics",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.crescimento",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.adocao",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.liquidez",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.seguranca",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.atencao",
+      "estado": "sem_dado"
+     }
+    ],
+    "obrigatorios": 22,
+    "sem_dado": [
+     "gate",
+     "mecanismo_valor",
+     "catalisadores",
+     "rubrica.fundamentos",
+     "rubrica.tokenomics",
+     "rubrica.crescimento",
+     "rubrica.catalisadores",
+     "rubrica.adocao",
+     "rubrica.liquidez",
+     "rubrica.seguranca",
+     "rubrica.atencao"
+    ],
+    "texto": "11 de 22 campos obrigatórios com fonte primária"
+   },
+   "codigo_validacao_rascunho": 0,
+   "gate": {
+    "nao_verificado": [
+     "NV_GOPLUS_CAMPOS_NULOS"
+    ],
+    "requer_explicacao": [],
+    "rotulos": [
+     "promocao_paga",
+     "protocolo_sem_dado_defillama",
+     "sinal_nao_prova"
+    ],
+    "veredito": "NAO_VERIFICADO",
+    "vetos": []
+   },
+   "identidade_confirmada": true,
+   "lacunas": [
+    "sem dado: gate",
+    "sem dado: mecanismo_valor",
+    "sem dado: catalisadores",
+    "sem dado: rubrica.fundamentos",
+    "sem dado: rubrica.tokenomics",
+    "sem dado: rubrica.crescimento",
+    "sem dado: rubrica.catalisadores",
+    "sem dado: rubrica.adocao",
+    "sem dado: rubrica.liquidez",
+    "sem dado: rubrica.seguranca",
+    "sem dado: rubrica.atencao",
+    "protocolo sem dado no DefiLlama: hack nos últimos 180 dias, rugged e deprecated não verificados (G2)",
+    "volume possivelmente inflado (wash trading): sem fonte gratuita para verificar"
+   ],
+   "mercado": {
+    "fdv_usd": 10000000.0,
+    "idade_dias": 1118.57,
+    "liquidez_maior_par_usd": 300000.0,
+    "liquidez_soma_usd": 300000.0,
+    "market_cap_usd": 5000000.0,
+    "oferta_circulante": 2500000.0,
+    "oferta_maxima": 5000000.0,
+    "oferta_total": 5000000.0,
+    "preco_usd": 2.0,
+    "promocao_paga": true,
+    "volume_24h_usd": 250000.0
+   },
+   "pendencias_gate": [
+    "NV_GOPLUS_CAMPOS_NULOS"
+   ]
+  },
+  "lp_v2_soma_acima_lista_completa_m4f": {
+   "cenarios": {
+    "multiplos": [
+     2,
+     5,
+     10
+    ],
+    "ocultos": [],
+    "slippage_impacto_pct": 0.33123253720136747,
+    "usd_brl": 5.4
+   },
+   "cobertura": {
+    "com_fonte_primaria": 11,
+    "itens": [
+     {
+      "campo": "identidade",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.preco_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.market_cap_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.fdv_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_circulante",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_total",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_maxima",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.volume_24h_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_soma_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_maior_par_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.idade_dias",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "gate",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "mecanismo_valor",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.fundamentos",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.tokenomics",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.crescimento",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.adocao",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.liquidez",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.seguranca",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.atencao",
+      "estado": "sem_dado"
+     }
+    ],
+    "obrigatorios": 22,
+    "sem_dado": [
+     "gate",
+     "mecanismo_valor",
+     "catalisadores",
+     "rubrica.fundamentos",
+     "rubrica.tokenomics",
+     "rubrica.crescimento",
+     "rubrica.catalisadores",
+     "rubrica.adocao",
+     "rubrica.liquidez",
+     "rubrica.seguranca",
+     "rubrica.atencao"
+    ],
+    "texto": "11 de 22 campos obrigatórios com fonte primária"
+   },
+   "codigo_validacao_rascunho": 0,
+   "gate": {
+    "nao_verificado": [
+     "NV_GOPLUS_CAMPOS_NULOS"
+    ],
+    "requer_explicacao": [],
+    "rotulos": [
+     "promocao_paga",
+     "protocolo_sem_dado_defillama",
+     "sinal_nao_prova"
+    ],
+    "veredito": "NAO_VERIFICADO",
+    "vetos": []
+   },
+   "identidade_confirmada": true,
+   "lacunas": [
+    "sem dado: gate",
+    "sem dado: mecanismo_valor",
+    "sem dado: catalisadores",
+    "sem dado: rubrica.fundamentos",
+    "sem dado: rubrica.tokenomics",
+    "sem dado: rubrica.crescimento",
+    "sem dado: rubrica.catalisadores",
+    "sem dado: rubrica.adocao",
+    "sem dado: rubrica.liquidez",
+    "sem dado: rubrica.seguranca",
+    "sem dado: rubrica.atencao",
+    "protocolo sem dado no DefiLlama: hack nos últimos 180 dias, rugged e deprecated não verificados (G2)",
+    "volume possivelmente inflado (wash trading): sem fonte gratuita para verificar"
+   ],
+   "mercado": {
+    "fdv_usd": 10000000.0,
+    "idade_dias": 1118.57,
+    "liquidez_maior_par_usd": 300000.0,
+    "liquidez_soma_usd": 300000.0,
+    "market_cap_usd": 5000000.0,
+    "oferta_circulante": 2500000.0,
+    "oferta_maxima": 5000000.0,
+    "oferta_total": 5000000.0,
+    "preco_usd": 2.0,
+    "promocao_paga": true,
+    "volume_24h_usd": 250000.0
+   },
+   "pendencias_gate": [
+    "NV_GOPLUS_CAMPOS_NULOS"
+   ]
+  },
+  "lp_v2_soma_acima_top_n_cheia_m4f": {
+   "cenarios": {
+    "multiplos": [
+     2,
+     5,
+     10
+    ],
+    "ocultos": [],
+    "slippage_impacto_pct": 0.33123253720136747,
+    "usd_brl": 5.4
+   },
+   "cobertura": {
+    "com_fonte_primaria": 11,
+    "itens": [
+     {
+      "campo": "identidade",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.preco_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.market_cap_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.fdv_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_circulante",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_total",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_maxima",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.volume_24h_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_soma_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_maior_par_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.idade_dias",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "gate",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "mecanismo_valor",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.fundamentos",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.tokenomics",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.crescimento",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.adocao",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.liquidez",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.seguranca",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.atencao",
+      "estado": "sem_dado"
+     }
+    ],
+    "obrigatorios": 22,
+    "sem_dado": [
+     "gate",
+     "mecanismo_valor",
+     "catalisadores",
+     "rubrica.fundamentos",
+     "rubrica.tokenomics",
+     "rubrica.crescimento",
+     "rubrica.catalisadores",
+     "rubrica.adocao",
+     "rubrica.liquidez",
+     "rubrica.seguranca",
+     "rubrica.atencao"
+    ],
+    "texto": "11 de 22 campos obrigatórios com fonte primária"
+   },
+   "codigo_validacao_rascunho": 0,
+   "gate": {
+    "nao_verificado": [
+     "NV_GOPLUS_CAMPOS_NULOS"
+    ],
+    "requer_explicacao": [],
+    "rotulos": [
+     "promocao_paga",
+     "protocolo_sem_dado_defillama",
+     "sinal_nao_prova"
+    ],
+    "veredito": "NAO_VERIFICADO",
+    "vetos": []
+   },
+   "identidade_confirmada": true,
+   "lacunas": [
+    "sem dado: gate",
+    "sem dado: mecanismo_valor",
+    "sem dado: catalisadores",
+    "sem dado: rubrica.fundamentos",
+    "sem dado: rubrica.tokenomics",
+    "sem dado: rubrica.crescimento",
+    "sem dado: rubrica.catalisadores",
+    "sem dado: rubrica.adocao",
+    "sem dado: rubrica.liquidez",
+    "sem dado: rubrica.seguranca",
+    "sem dado: rubrica.atencao",
+    "protocolo sem dado no DefiLlama: hack nos últimos 180 dias, rugged e deprecated não verificados (G2)",
+    "volume possivelmente inflado (wash trading): sem fonte gratuita para verificar"
+   ],
+   "mercado": {
+    "fdv_usd": 10000000.0,
+    "idade_dias": 1118.57,
+    "liquidez_maior_par_usd": 300000.0,
+    "liquidez_soma_usd": 300000.0,
+    "market_cap_usd": 5000000.0,
+    "oferta_circulante": 2500000.0,
+    "oferta_maxima": 5000000.0,
+    "oferta_total": 5000000.0,
+    "preco_usd": 2.0,
+    "promocao_paga": true,
+    "volume_24h_usd": 250000.0
+   },
+   "pendencias_gate": [
+    "NV_GOPLUS_CAMPOS_NULOS"
+   ]
+  },
+  "lp_v2_soma_no_limite_aceita_m4f": {
+   "cenarios": {
+    "multiplos": [
+     2,
+     5,
+     10
+    ],
+    "ocultos": [],
+    "slippage_impacto_pct": 0.33123253720136747,
+    "usd_brl": 5.4
+   },
+   "cobertura": {
+    "com_fonte_primaria": 12,
+    "itens": [
+     {
+      "campo": "identidade",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.preco_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.market_cap_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.fdv_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_circulante",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_total",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_maxima",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.volume_24h_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_soma_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_maior_par_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.idade_dias",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "gate",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "mecanismo_valor",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.fundamentos",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.tokenomics",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.crescimento",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.adocao",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.liquidez",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.seguranca",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.atencao",
+      "estado": "sem_dado"
+     }
+    ],
+    "obrigatorios": 22,
+    "sem_dado": [
+     "mecanismo_valor",
+     "catalisadores",
+     "rubrica.fundamentos",
+     "rubrica.tokenomics",
+     "rubrica.crescimento",
+     "rubrica.catalisadores",
+     "rubrica.adocao",
+     "rubrica.liquidez",
+     "rubrica.seguranca",
+     "rubrica.atencao"
+    ],
+    "texto": "12 de 22 campos obrigatórios com fonte primária"
+   },
+   "codigo_validacao_rascunho": 0,
+   "gate": {
+    "nao_verificado": [],
+    "requer_explicacao": [],
+    "rotulos": [
+     "promocao_paga",
+     "protocolo_sem_dado_defillama",
+     "sinal_nao_prova"
+    ],
+    "veredito": "APROVADO",
+    "vetos": []
+   },
+   "identidade_confirmada": true,
+   "lacunas": [
+    "sem dado: mecanismo_valor",
+    "sem dado: catalisadores",
+    "sem dado: rubrica.fundamentos",
+    "sem dado: rubrica.tokenomics",
+    "sem dado: rubrica.crescimento",
+    "sem dado: rubrica.catalisadores",
+    "sem dado: rubrica.adocao",
+    "sem dado: rubrica.liquidez",
+    "sem dado: rubrica.seguranca",
+    "sem dado: rubrica.atencao",
+    "protocolo sem dado no DefiLlama: hack nos últimos 180 dias, rugged e deprecated não verificados (G2)",
+    "volume possivelmente inflado (wash trading): sem fonte gratuita para verificar"
+   ],
+   "mercado": {
+    "fdv_usd": 10000000.0,
+    "idade_dias": 1118.57,
+    "liquidez_maior_par_usd": 300000.0,
+    "liquidez_soma_usd": 300000.0,
+    "market_cap_usd": 5000000.0,
+    "oferta_circulante": 2500000.0,
+    "oferta_maxima": 5000000.0,
+    "oferta_total": 5000000.0,
+    "preco_usd": 2.0,
+    "promocao_paga": true,
+    "volume_24h_usd": 250000.0
+   },
+   "pendencias_gate": []
+  },
+  "sem_dado_mcap_e_max_supply": {
+   "cenarios": {
+    "multiplos": [
+     2,
+     5,
+     10
+    ],
+    "ocultos": [],
+    "slippage_impacto_pct": 0.33123253720136747,
+    "usd_brl": 5.4
+   },
+   "cobertura": {
+    "com_fonte_primaria": 9,
+    "itens": [
+     {
+      "campo": "identidade",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.preco_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.market_cap_usd",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "snapshot.fdv_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_circulante",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "snapshot.oferta_total",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.oferta_maxima",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "snapshot.volume_24h_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_soma_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.liquidez_maior_par_usd",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "snapshot.idade_dias",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "gate",
+      "estado": "fonte_primaria"
+     },
+     {
+      "campo": "mecanismo_valor",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.fundamentos",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.tokenomics",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.crescimento",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.catalisadores",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.adocao",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.liquidez",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.seguranca",
+      "estado": "sem_dado"
+     },
+     {
+      "campo": "rubrica.atencao",
+      "estado": "sem_dado"
+     }
+    ],
+    "obrigatorios": 22,
+    "sem_dado": [
+     "snapshot.market_cap_usd",
+     "snapshot.oferta_circulante",
+     "snapshot.oferta_maxima",
+     "mecanismo_valor",
+     "catalisadores",
+     "rubrica.fundamentos",
+     "rubrica.tokenomics",
+     "rubrica.crescimento",
+     "rubrica.catalisadores",
+     "rubrica.adocao",
+     "rubrica.liquidez",
+     "rubrica.seguranca",
+     "rubrica.atencao"
+    ],
+    "texto": "9 de 22 campos obrigatórios com fonte primária"
+   },
+   "codigo_validacao_rascunho": 0,
+   "gate": {
+    "nao_verificado": [],
+    "requer_explicacao": [],
+    "rotulos": [
+     "promocao_paga",
+     "protocolo_sem_dado_defillama",
+     "sinal_nao_prova"
+    ],
+    "veredito": "APROVADO",
+    "vetos": []
+   },
+   "identidade_confirmada": true,
+   "lacunas": [
+    "sem dado: snapshot.market_cap_usd (CoinGecko devolveu market cap 0: oferta circulante não informada)",
+    "sem dado: snapshot.oferta_circulante (CoinGecko devolveu oferta circulante 0)",
+    "sem dado: snapshot.oferta_maxima (sem max_supply no CoinGecko)",
+    "sem dado: mecanismo_valor",
+    "sem dado: catalisadores",
+    "sem dado: rubrica.fundamentos",
+    "sem dado: rubrica.tokenomics",
+    "sem dado: rubrica.crescimento",
+    "sem dado: rubrica.catalisadores",
+    "sem dado: rubrica.adocao",
+    "sem dado: rubrica.liquidez",
+    "sem dado: rubrica.seguranca",
+    "sem dado: rubrica.atencao",
+    "protocolo sem dado no DefiLlama: hack nos últimos 180 dias, rugged e deprecated não verificados (G2)",
+    "volume possivelmente inflado (wash trading): sem fonte gratuita para verificar"
+   ],
+   "mercado": {
+    "fdv_usd": 10000000.0,
+    "idade_dias": 1118.57,
+    "liquidez_maior_par_usd": 300000.0,
+    "liquidez_soma_usd": 300000.0,
+    "market_cap_usd": {
+     "sem_dado": "CoinGecko devolveu market cap 0: oferta circulante não informada"
+    },
+    "oferta_circulante": {
+     "sem_dado": "CoinGecko devolveu oferta circulante 0"
+    },
+    "oferta_maxima": {
+     "sem_dado": "sem max_supply no CoinGecko"
+    },
+    "oferta_total": 5000000.0,
+    "preco_usd": 2.0,
+    "promocao_paga": true,
+    "volume_24h_usd": 250000.0
+   },
+   "pendencias_gate": []
+  }
+ },
+ "metodologia": {
+  "SKILL.md": "30fb0e1027280d19859db87f992c4128d49ac9c9d01e26f233d5df8685533f13",
+  "references/adr-001-skill-first.md": "49cac0f8961c6ffea739cb314325095c1230010130d7f300e645892f6cdc445f",
+  "references/descoberta.md": "15333e1db82e58ec7517d1821b21ffd52021f821b8f182b2cd34f2ab133e7c75",
+  "references/ficha.md": "347cd30d50831a697e017c5982d2f2e4beed68a6c26c93436594a1ea7fd53406",
+  "references/fontes.md": "eaf4957f7585bdda42903c05250310a1489017f9b15a8420104942bbcd4a7d4b"
+ },
+ "versao_metodologia": "cripton-v0.1"
+}

@@ -1,0 +1,45 @@
+{
+ "token": {
+  "name": "Token Sintetico",
+  "symbol": "TKN",
+  "decimals": 18,
+  "address": "0x1111111111111111111111111111111111111111",
+  "totalHolders": 4321
+ },
+ "withToken": {
+  "name": "Wrapped Ether",
+  "symbol": "WETH",
+  "decimals": 18,
+  "address": "0x3333333333333333333333333333333333333333",
+  "totalHolders": 100000
+ },
+ "summary": {
+  "risk": "low",
+  "riskLevel": 1,
+  "flags": []
+ },
+ "simulationSuccess": true,
+ "honeypotResult": {
+  "isHoneypot": false
+ },
+ "simulationResult": {
+  "buyTax": 0,
+  "sellTax": 0,
+  "transferTax": 0,
+  "buyGas": "150000",
+  "sellGas": "120000"
+ },
+ "flags": [],
+ "contractCode": {
+  "openSource": true,
+  "rootOpenSource": true,
+  "isProxy": false,
+  "hasProxyCalls": false
+ },
+ "chain": {
+  "id": "1",
+  "name": "Ethereum",
+  "shortName": "eth",
+  "currency": "ETH"
+ }
+}

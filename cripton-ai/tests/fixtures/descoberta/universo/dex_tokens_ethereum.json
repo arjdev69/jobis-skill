@@ -1,0 +1,179 @@
+[
+ {
+  "chainId": "ethereum",
+  "dexId": "uniswap",
+  "url": "https://dexscreener.example/ethereum/0x6161616161616161616161616161616161616161",
+  "pairAddress": "0x6161616161616161616161616161616161616161",
+  "baseToken": {
+   "address": "0x1717171717171717171717171717171717171717",
+   "name": "Iota",
+   "symbol": "IOTA"
+  },
+  "quoteToken": {
+   "address": "0xC0c0c0C0c0c0C0c0c0C0c0c0C0c0c0C0c0c0C0c0",
+   "name": "Wrapped",
+   "symbol": "WETH"
+  },
+  "priceNative": "6.666666666666667e-06",
+  "priceUsd": "0.02",
+  "txns": {
+   "m5": {
+    "buys": 0,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 2,
+    "sells": 1
+   },
+   "h24": {
+    "buys": 40,
+    "sells": 35
+   }
+  },
+  "volume": {
+   "h24": 60000.0,
+   "h1": 2500.0
+  },
+  "priceChange": {
+   "h1": 0.5,
+   "h24": 2.0
+  },
+  "liquidity": {
+   "usd": 250000.0,
+   "base": 6250000.0,
+   "quote": 41.666666666666664
+  },
+  "fdv": 10000000.0,
+  "marketCap": 9000000.0,
+  "pairCreatedAt": 1718884800000,
+  "info": {
+   "imageUrl": "https://imagens.example/x.png",
+   "websites": [
+    {
+     "url": "https://golpe.example"
+    }
+   ]
+  },
+  "labels": [
+   "v2"
+  ]
+ },
+ {
+  "chainId": "ethereum",
+  "dexId": "uniswap",
+  "url": "https://dexscreener.example/ethereum/0x6262626262626262626262626262626262626262",
+  "pairAddress": "0x6262626262626262626262626262626262626262",
+  "baseToken": {
+   "address": "0xA2a2a2A2a2a2A2a2a2A2a2a2A2a2a2A2a2a2A2a2",
+   "name": "Alfa",
+   "symbol": "ALFA"
+  },
+  "quoteToken": {
+   "address": "0xC0c0c0C0c0c0C0c0c0C0c0c0C0c0c0C0c0c0C0c0",
+   "name": "Wrapped",
+   "symbol": "WETH"
+  },
+  "priceNative": "0.0005333333333333334",
+  "priceUsd": "1.6",
+  "txns": {
+   "m5": {
+    "buys": 0,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 2,
+    "sells": 1
+   },
+   "h24": {
+    "buys": 40,
+    "sells": 35
+   }
+  },
+  "volume": {
+   "h24": 60000.0,
+   "h1": 2500.0
+  },
+  "priceChange": {
+   "h1": 0.5,
+   "h24": 2.0
+  },
+  "liquidity": {
+   "usd": 200000.0,
+   "base": 62500.0,
+   "quote": 33.333333333333336
+  },
+  "fdv": 10000000.0,
+  "marketCap": 9000000.0,
+  "pairCreatedAt": 1770724800000,
+  "info": {
+   "imageUrl": "https://imagens.example/x.png",
+   "websites": [
+    {
+     "url": "https://golpe.example"
+    }
+   ]
+  },
+  "labels": [
+   "v2"
+  ]
+ },
+ {
+  "chainId": "ethereum",
+  "dexId": "uniswap",
+  "url": "https://dexscreener.example/ethereum/0x6363636363636363636363636363636363636363",
+  "pairAddress": "0x6363636363636363636363636363636363636363",
+  "baseToken": {
+   "address": "0xD1d1d1D1d1d1D1d1d1D1d1d1D1d1d1D1d1d1D1d1",
+   "name": "Delta",
+   "symbol": "DELTA"
+  },
+  "quoteToken": {
+   "address": "0xC0c0c0C0c0c0C0c0c0C0c0c0C0c0c0C0c0c0C0c0",
+   "name": "Wrapped",
+   "symbol": "WETH"
+  },
+  "priceNative": "4.9999999999999996e-05",
+  "priceUsd": "0.15",
+  "txns": {
+   "m5": {
+    "buys": 0,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 2,
+    "sells": 1
+   },
+   "h24": {
+    "buys": 40,
+    "sells": 35
+   }
+  },
+  "volume": {
+   "h24": 60000.0,
+   "h1": 2500.0
+  },
+  "priceChange": {
+   "h1": 0.5,
+   "h24": 2.0
+  },
+  "liquidity": {
+   "usd": 300000.0,
+   "base": 1000000.0,
+   "quote": 50.0
+  },
+  "fdv": 10000000.0,
+  "marketCap": 9000000.0,
+  "pairCreatedAt": 1753444800000,
+  "info": {
+   "imageUrl": "https://imagens.example/x.png",
+   "websites": [
+    {
+     "url": "https://golpe.example"
+    }
+   ]
+  },
+  "labels": [
+   "v2"
+  ]
+ }
+]

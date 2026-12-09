@@ -5,3 +5,4 @@ Coleção de skills para agentes de IA.
 ## Skills
 
 - [brq-workspace-bootstrap](brq-workspace-bootstrap/SKILL.md) — prepara, valida ou repara workspaces locais com vários repositórios GitHub independentes.
+- [cripton](cripton-ai/SKILL.md) — pesquisa cética de criptoativos para uso pessoal, só por invocação explícita no Codex; não recomenda compra ou venda. Os dados ficam em `cripton-ai/data/`, fora do git.

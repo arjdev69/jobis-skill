@@ -1,0 +1,59 @@
+{
+ "token": {
+  "name": "Heuristica Sintetica",
+  "symbol": "HEUR",
+  "decimals": 18,
+  "address": "0xa5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+  "totalHolders": 5000
+ },
+ "withToken": {
+  "name": "Wrapped Ether",
+  "symbol": "WETH",
+  "decimals": 18,
+  "address": "0x3333333333333333333333333333333333333333",
+  "totalHolders": 100000
+ },
+ "summary": {
+  "risk": "honeypot",
+  "riskLevel": 100,
+  "flags": [
+   {
+    "flag": "high_fail_rate",
+    "severity": "high"
+   }
+  ]
+ },
+ "simulationSuccess": true,
+ "honeypotResult": {
+  "isHoneypot": true,
+  "honeypotReason": "HONEYPOT DETECTED"
+ },
+ "simulationResult": {
+  "buyTax": 0,
+  "sellTax": 0,
+  "transferTax": 0,
+  "buyGas": "150000",
+  "sellGas": "120000"
+ },
+ "flags": [
+  "high_fail_rate"
+ ],
+ "contractCode": {
+  "openSource": true,
+  "rootOpenSource": true,
+  "isProxy": false,
+  "hasProxyCalls": false
+ },
+ "chain": {
+  "id": "1",
+  "name": "Ethereum",
+  "shortName": "eth",
+  "currency": "ETH"
+ },
+ "holderAnalysis": {
+  "holders": "5000",
+  "successful": "4400",
+  "failed": "600",
+  "siphoned": "0"
+ }
+}

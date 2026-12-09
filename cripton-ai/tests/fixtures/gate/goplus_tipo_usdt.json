@@ -1,0 +1,125 @@
+{
+ "anti_whale_modifiable": "0",
+ "buy_tax": "0",
+ "can_take_back_ownership": "0",
+ "cannot_buy": "0",
+ "creator_address": "0x9999999999999999999999999999999999999903",
+ "creator_balance": "2500.5",
+ "creator_percent": "0.000000",
+ "external_call": "1",
+ "hidden_owner": "0",
+ "holder_count": "987654",
+ "holders": [
+  {
+   "address": "0x0000000000000000000000000000000000009100",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "188000.0",
+   "percent": "0.188000000000000000",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009101",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "114000.0",
+   "percent": "0.114000000000000004",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009102",
+   "tag": "",
+   "is_contract": 1,
+   "balance": "50000.0",
+   "percent": "0.050000000000000003",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009103",
+   "tag": "",
+   "is_contract": 1,
+   "balance": "43000.0",
+   "percent": "0.042999999999999997",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009104",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "33000.0",
+   "percent": "0.033000000000000002",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009105",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "26000.0",
+   "percent": "0.025999999999999999",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009106",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "18000.0",
+   "percent": "0.017999999999999999",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009107",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "15000.0",
+   "percent": "0.014999999999999999",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009108",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "7000.0",
+   "percent": "0.007000000000000000",
+   "is_locked": 0
+  },
+  {
+   "address": "0x0000000000000000000000000000000000009109",
+   "tag": "",
+   "is_contract": 0,
+   "balance": "6000.0",
+   "percent": "0.006000000000000000",
+   "is_locked": 0
+  }
+ ],
+ "honeypot_with_same_creator": "0",
+ "is_anti_whale": "0",
+ "is_blacklisted": "1",
+ "is_honeypot": "0",
+ "is_in_cex": {
+  "listed": "1",
+  "cex_list": [
+   "Exchange A",
+   "Exchange B"
+  ]
+ },
+ "is_in_dex": "1",
+ "is_mintable": "1",
+ "is_open_source": "1",
+ "is_proxy": "0",
+ "is_whitelisted": "0",
+ "owner_address": "0x5555555555555555555555555555555555555555",
+ "owner_balance": "100",
+ "owner_change_balance": "1",
+ "owner_percent": "0.000001",
+ "personal_slippage_modifiable": "0",
+ "selfdestruct": "0",
+ "sell_tax": "0",
+ "slippage_modifiable": "1",
+ "token_name": "Dolar Sintetico",
+ "token_symbol": "USDS",
+ "total_supply": "50000000000",
+ "trading_cooldown": "0",
+ "transfer_pausable": "1",
+ "transfer_tax": "",
+ "trust_list": "1"
+}

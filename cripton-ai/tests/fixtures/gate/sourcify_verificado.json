@@ -1,0 +1,20 @@
+{
+ "proxyResolution": {
+  "isProxy": false,
+  "proxyType": null,
+  "implementations": []
+ },
+ "deployment": {
+  "transactionHash": "0xabababababababababababababababababababababababababababababababab",
+  "blockNumber": "1234567",
+  "transactionIndex": "3",
+  "deployer": "0x9999999999999999999999999999999999999901"
+ },
+ "matchId": "100001",
+ "creationMatch": "exact_match",
+ "runtimeMatch": "exact_match",
+ "verifiedAt": "2025-01-01T00:00:00Z",
+ "match": "exact_match",
+ "chainId": "1",
+ "address": "0x1111111111111111111111111111111111111111"
+}
