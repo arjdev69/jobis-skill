@@ -50,7 +50,7 @@ Números que não são dado observado ficam fora dessa regra: `horizonte_meses`,
 | `contratese`, `contratese_em` | Objeções com `evidence_id`, modelo e hash da entrada usada |
 | `tese`, `tese_em` | Texto da tese; `tese_em` > `contratese_em` |
 | `catalisadores` | `[{texto, data, evidence_id}]`. Status `tese` exige ao menos um com data válida `AAAA-MM-DD` |
-| `cenarios` | Saída de `cenarios.py`: ordem simulada, slippage, câmbio com data pedida e efetiva, linhas 2x/5x/10x; 50x e 100x só com taxa-base com fonte |
+| `cenarios` | Saída de `cenarios.py`: ordem simulada, slippage, câmbio com data pedida e efetiva, linhas 2x/5x/10x; 50x e 100x só com taxa-base com fonte. A ficha mostra o preço unitário em USD e, quando preço e câmbio rastreáveis estiverem disponíveis, o equivalente convertido em BRL com fontes e datas. |
 | `riscos`, `lacunas` | Status `tese` exige ao menos um risco. Lacunas automáticas (campos sem dado, cenários ausentes, wash trading sem fonte gratuita) somadas às da investigação |
 | `invalidacoes` | `[(métrica, operador, limiar, prazo)]` |
 | `regra_realizacao` | Padrão: reavaliar com snapshot novo, sem reancorar num múltiplo maior |

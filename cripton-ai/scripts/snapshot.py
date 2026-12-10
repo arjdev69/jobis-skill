@@ -758,6 +758,14 @@ def _formatar_v(registro: Any, prefixo: str = "US$ ", casas: int = 2, sufixo: st
     return f"{texto} ({_nome_fonte(registro.get('source_url'))}, {registro.get('observed_at')})"
 
 
+def _formatar_preco(registro: Any) -> str:
+    if eh_sem_dado(registro):
+        return f"sem dado ({registro.get('motivo') or 'sem motivo'})"
+    if not isinstance(registro, dict) or numero(registro.get("valor")) is None:
+        return "sem dado (preço sem valor numérico)"
+    return f"US$ {numero(registro['valor']):.10g} ({_nome_fonte(registro.get('source_url'))}, {registro.get('observed_at') or 'sem data'})"
+
+
 def _lista(itens: List[str]) -> str:
     return ", ".join(itens) if itens else "nenhum"
 
@@ -813,7 +821,7 @@ def texto_coleta(snapshot: Dict[str, Any], caminho: Path) -> str:
         f"Origem da ideia: {_citar(snapshot['origem_ideia'])}",
         f"Identidade confirmada em 2 fontes (rpc e coingecko): símbolo {_citar_emissor(fonte_rpc['symbol'])}, nome {_citar_emissor(fonte_rpc['name'])} ({ROTULO_EMISSOR}), {fonte_rpc['decimals']} casas",
         "Mercado:",
-        f"- preço: {_formatar_v(mercado_atual['preco_usd'], casas=6)}",
+        f"- preço unitário: {_formatar_preco(mercado_atual['preco_usd'])} por token",
         f"- market cap: {_formatar_v(mercado_atual['market_cap_usd'])}",
         f"- FDV: {_formatar_v(mercado_atual['fdv_usd'])}",
         f"- oferta circulante / total / máxima: {_formatar_v(mercado_atual['oferta_circulante'], prefixo='')} / {_formatar_v(mercado_atual['oferta_total'], prefixo='')} / {_formatar_v(mercado_atual['oferta_maxima'], prefixo='')}",

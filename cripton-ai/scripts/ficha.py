@@ -1289,6 +1289,17 @@ def rotulo_fonte(fonte: Any) -> str:
     return fonte.split(":", 1)[0]
 
 
+def formatar_preco_usd(registro: Any) -> str:
+    if comum.eh_sem_dado(registro):
+        return f"sem dado ({celula(registro.get('motivo') or 'sem motivo')})"
+    if not eh_valor_rastreavel(registro):
+        return "sem dado (preço sem fonte rastreável)"
+    valor_preco = comum.numero(registro.get("valor"))
+    if valor_preco is None:
+        return "sem dado (preço sem valor numérico)"
+    return f"US$ {valor_preco:.10g} ({celula(rotulo_fonte(registro.get('source_url')))}, {celula(registro.get('observed_at') or 'sem data')})"
+
+
 def celula(texto: Any) -> str:
     return str(texto).replace("|", "/").replace("\r", " ").replace("\n", " ").strip()
 
@@ -1472,7 +1483,24 @@ def renderizar_markdown(dados: dict) -> str:
         registro = mercado.get(campo)
         fonte = registro.get("source_url") if isinstance(registro, dict) else None
         instante = registro.get("observed_at") if isinstance(registro, dict) else None
-        linhas.append(f"| {campo} | {formatar_registro(registro)} | {celula(rotulo_fonte(fonte))} | {celula(instante or 'sem dado')} |")
+        valor_campo = formatar_preco_usd(registro) if campo == "preco_usd" else formatar_registro(registro)
+        linhas.append(f"| {campo} | {valor_campo} | {celula(rotulo_fonte(fonte))} | {celula(instante or 'sem dado')} |")
+    preco_usd = mercado.get("preco_usd")
+    cenarios_registro = dados.get("cenarios") if isinstance(dados.get("cenarios"), dict) else {}
+    cenarios_dados = cenarios_registro.get("dados") if isinstance(cenarios_registro.get("dados"), dict) else {}
+    cambio = cenarios_dados.get("cambio") if isinstance(cenarios_dados.get("cambio"), dict) else {}
+    taxa_usd_brl = cambio.get("usd_brl")
+    preco_usd_valor = comum.numero(preco_usd.get("valor")) if eh_valor_rastreavel(preco_usd) else None
+    taxa_usd_brl_valor = comum.numero(taxa_usd_brl.get("valor")) if eh_valor_rastreavel(taxa_usd_brl) else None
+    if preco_usd_valor is not None and taxa_usd_brl_valor is not None:
+        preco_brl = preco_usd_valor * taxa_usd_brl_valor
+        cambio_fonte = taxa_usd_brl.get("source_url") if isinstance(taxa_usd_brl, dict) else None
+        cambio_observado = taxa_usd_brl.get("observed_at") if isinstance(taxa_usd_brl, dict) else None
+        linhas.append(
+            f"- Preço unitário convertido: R$ {preco_brl:.10g} por token (preço {formatar_preco_usd(preco_usd)} × câmbio USD/BRL {taxa_usd_brl_valor:,.4f}; câmbio efetivo de {cambio.get('data_efetiva') or 'sem dado'}, observado em {cambio_observado or 'sem dado'} via {codigo_inline(rotulo_fonte(cambio_fonte))})"
+        )
+    else:
+        linhas.append("- Preço unitário em BRL: sem dado (preço USD ou câmbio USD/BRL indisponível)")
     par = snapshot.get("maior_par")
     if isinstance(par, dict):
         linhas.append("")
