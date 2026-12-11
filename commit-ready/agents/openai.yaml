@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commit Ready"
+  short_description: "Avalia prontidão e cria commits"
+  default_prompt: "Analise as alterações, avalie se estão prontas para commit e proponha uma mensagem alinhada ao projeto."
